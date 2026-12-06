@@ -83,7 +83,7 @@
 
 | ไฟล์ (.exe) | ขนาด | หน้าที่และการใช้งาน | ลิงก์ดาวน์โหลดตรง |
 | --- | --- | --- | --- |
-| `TKRSProject.exe` | 106.92 MB | โปรแกรมหลักแบบพกพา รันได้ทันทีด้วยสิทธิ์ User ปกติ (ไม่เด้ง UAC) | [ดาวน์โหลด TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
+| `TKRSProject.exe` | 107.13 MB | โปรแกรมหลักแบบพกพา รันได้ทันทีด้วยสิทธิ์ User ปกติ (ไม่เด้ง UAC) | [ดาวน์โหลด TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
 | `TKRS_Desktop_Normal.exe` | 249 KB | ตัวเรียกโหมดหน้าจอ Desktop สิทธิ์ปกติ (วางไว้โฟลเดอร์เดียวกับ `TKRSProject.exe`) | [ดาวน์โหลด TKRS_Desktop_Normal.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Normal.exe) |
 | `TKRS_Desktop_Admin.exe` | 249 KB | ตัวเรียกโหมด Desktop OS Shell สิทธิ์แอดมินพร้อมหน้าต่าง UAC (วางไว้โฟลเดอร์เดียวกับ `TKRSProject.exe`) | [ดาวน์โหลด TKRS_Desktop_Admin.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Admin.exe) |
 | `TKRS_Restore_Windows_Desktop.exe` | 240 KB | เครื่องมือกู้คืนหน้าจอ Windows เดิม (Native Rust) หยุด Watchdog และปลด Desktop OS ภายในเสี้ยววินาที | [ดาวน์โหลด TKRS_Restore_Windows_Desktop.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Restore_Windows_Desktop.exe) |
@@ -139,7 +139,7 @@ All binaries are hosted on [Releases v1.0.0](https://github.com/magapower2549-te
 
 | Executable (.exe) | Size | Purpose | Direct Download |
 | --- | --- | --- | --- |
-| `TKRSProject.exe` | 106.92 MB | Main portable Windows x64 executable. Runs immediately in Standard User mode with zero UAC prompt. | [Download TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
+| `TKRSProject.exe` | 107.13 MB | Main portable Windows x64 executable. Runs immediately in Standard User mode with zero UAC prompt. | [Download TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
 | `TKRS_Desktop_Normal.exe` | 249 KB | Standard-user Desktop launcher. Place next to `TKRSProject.exe` to open desktop mode without UAC. | [Download TKRS_Desktop_Normal.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Normal.exe) |
 | `TKRS_Desktop_Admin.exe` | 249 KB | Administrator UAC Desktop OS launcher. Place next to `TKRSProject.exe` to start with Administrator rights. | [Download TKRS_Desktop_Admin.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Admin.exe) |
 | `TKRS_Restore_Windows_Desktop.exe` | 240 KB | Pure Win32 Native Rust recovery tool. Stops Watchdog, clears `Winlogon\Shell`, and restores Windows Explorer in under 0.1s. | [Download TKRS_Restore_Windows_Desktop.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Restore_Windows_Desktop.exe) |
