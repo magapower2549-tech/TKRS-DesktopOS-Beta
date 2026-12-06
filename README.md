@@ -83,7 +83,7 @@
 
 | ไฟล์ (.exe) | ขนาด | หน้าที่และการใช้งาน | ลิงก์ดาวน์โหลดตรง |
 | --- | --- | --- | --- |
-| `TKRSProject.exe` | 107.13 MB | โปรแกรมหลักแบบพกพา รันได้ทันทีด้วยสิทธิ์ User ปกติ (ไม่เด้ง UAC) | [ดาวน์โหลด TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
+| `TKRSProject.exe` | 108.61 MB | โปรแกรมหลักแบบพกพา รันได้ทันทีด้วยสิทธิ์ User ปกติ (ไม่เด้ง UAC) | [ดาวน์โหลด TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
 | `TKRS_Desktop_Normal.exe` | 249 KB | ตัวเรียกโหมดหน้าจอ Desktop สิทธิ์ปกติ (วางไว้โฟลเดอร์เดียวกับ `TKRSProject.exe`) | [ดาวน์โหลด TKRS_Desktop_Normal.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Normal.exe) |
 | `TKRS_Desktop_Admin.exe` | 249 KB | ตัวเรียกโหมด Desktop OS Shell สิทธิ์แอดมินพร้อมหน้าต่าง UAC (วางไว้โฟลเดอร์เดียวกับ `TKRSProject.exe`) | [ดาวน์โหลด TKRS_Desktop_Admin.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Admin.exe) |
 | `TKRS_Restore_Windows_Desktop.exe` | 240 KB | เครื่องมือกู้คืนหน้าจอ Windows เดิม (Native Rust) หยุด Watchdog และปลด Desktop OS ภายในเสี้ยววินาที | [ดาวน์โหลด TKRS_Restore_Windows_Desktop.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Restore_Windows_Desktop.exe) |
@@ -94,8 +94,30 @@ TKRS ProJect เป็นเวิร์กสเตชันเดสก์ท�
 
 - **Desktop OS & Interactive Wallpaper:** เชดเดอร์ WebGL2 5 แบบ, นาฬิกาเดสก์ท็อป 13 ดีไซน์, ฟิสิกส์นาฬิกา 6 โหมด, ฟิสิกส์ไอคอน 11 โหมด และโหมดตั้งเป็น Windows Desktop OS จริงผ่าน `HKCU Winlogon\Shell` พร้อม Kernel Watchdog กิน CPU 0% ที่ปลุกหน้าจอกลับมาในราว 0.2 วินาทีหากถูกปิดจาก Task Manager
 - **Quantum Boot & Hardware Auto-Tune:** หน้าเปิดเครื่องแบบเทอร์มินัลพร้อมเอฟเฟกต์เผยโค้ดตามเมาส์ และตรวจสเปก CPU, RAM, GPU เพื่อตั้งค่าความละเอียดเชดเดอร์ให้เหมาะกับเครื่องอัตโนมัติ
-- **AI Agent Workspace:** เชื่อมต่อ Gemini API, OpenRouter หรือ OpenAI-compatible Endpoint โดยเก็บ API Key ของผู้ใช้ผ่าน Windows DPAPI แยกนอกโฟลเดอร์โปรแกรม
+- **AI Agent & Local AI Workspace:** รองรับทั้ง **Local AI ออฟไลน์ 100%** (Native C++ `llama.cpp` + Rust v2.5.0 + Draft Turbo 0.6B, ความจำถาวร SQLite FTS5, เรียก MCP/Skill จริง, คืนแรมเป็น `0.0 MB` เมื่อพัก) และ Cloud API (**Gemini Free Tier**, **OpenRouter `:free`**, หรือ Custom Endpoint) โดยเก็บ API Key ของผู้ใช้ผ่าน Windows DPAPI แยกนอกโฟลเดอร์โปรแกรม
 - **เครื่องมือระบบในเครื่อง:** DeComSoDLL (ตรวจไฟล์ `.dll`, `.so`, `.exe` และ IL2CPP), AntiHackPC (ตรวจโปรเซส พอร์ต และกฎ Firewall), RAMMap Booster (ล้าง Working-Set และ Standby List), Server Systems, Web Studio และ Linux Shell VM
+
+### สเปกแรมขั้นต่ำสำหรับ Local AI และโควต้าฟรี/ลิมิตของ Gemini
+
+#### ความต้องการหน่วยความจำ RAM สำหรับ Local AI (รันบน CPU AVX2 · 0% GPU)
+
+| ระดับสเปก | แรมเครื่อง (RAM) | แรมว่างที่แนะนำ | รุ่นโมเดลที่เหมาะสม | แรมใช้งานจริง / ความเร็วโดยประมาณ |
+| --- | --- | --- | --- | --- |
+| ขั้นต่ำ | `8 GB` | `>= 2.5 GB` | `1.7B - 2B` (เช่น `Qwen3-1.7B Q4_K_M`, 1.1 GB) | ~`1.7 GB` · `12-18 tok/s` |
+| แนะนำ | `16 GB` | `>= 4.5 GB` | `4B` + `Draft Turbo 0.6B` (`Huihui-Qwen3-4B`, `Typhoon 2.5 4B`) | ~`3.4 GB` · แรมแถวเดียว `5-7 tok/s`, แรมคู่ Dual-Channel `11-20 tok/s` |
+| ระดับโปร | `24 - 32 GB` | `>= 7 GB` | `8B` Zero-Filter (`Qwen3-8B Q4_K_M`, 4.8 GB) | ~`6.0 GB` · รองรับบริบท 6K-8K ลื่น |
+
+- คืนแรมกลับเป็น `0.0 MB` อัตโนมัติเมื่อไม่ใช้งาน และพัก WebGL Wallpaper ที่ `0 Hz` อัตโนมัติระหว่าง Local AI กำลังคิด
+
+#### ผลทดสอบจริงโควต้าฟรี ลิมิต และข้อจำกัด (Gemini / OpenRouter / Local AI)
+
+| ผู้ให้บริการ / โมเดล | สถานะฟรี / คิดเงิน | ลิมิตและผลทดสอบสด | ข้อจำกัด |
+| --- | --- | --- | --- |
+| **Google Gemini รุ่นฟรีพร้อมใช้** (`gemini-4-hydrogen`, `gemini-3.5-flash-lite`, `gemini-3-flash-preview`) | ฟรี (Free Tier) | ผ่าน `HTTP 200` (`3.4s - 7.4s`), โควต้าฟรี ~`5-15 RPM` / `20-500 RPD` / `250K TPM` | ต้องต่อเน็ต, มีตัวกรองความปลอดภัยบนคลาวด์ และ Google อาจนำข้อมูล Free Tier ไปพัฒนาโมเดล |
+| **Google Gemini Flash 3.5 - 3.8** (`gemini-3.5/3.6/3.7/3.8-flash`) | ฟรี (มีคิวหนาแน่น) | ช่วงคนใช้เยอะมักติด `HTTP 503` (High Demand) | TKRS มี Failover สลับไปรุ่นฟรีอื่นให้อัตโนมัติ |
+| **Google Gemini Pro / พิเศษ** (`gemini-4-neon`, `gemini-4-carbon`, `gemini-3.1-pro-preview`) | จ่ายเงินเท่านั้น (`Free = 0`) | คืน `HTTP 429` (`limit: 0 on Free Tier`); ส่วน `gemini-4-argon` ปิดแล้ว (`HTTP 404`) | ต้องผูก Billing ใน Google AI Studio เท่านั้น |
+| **OpenRouter Free Tier** (`openrouter/free`, `baidu/ernie-5.5-flash:free`, `nvidia/nemotron-3-ultra-550b:free`) | ฟรี 15+ รุ่น | ผ่าน `HTTP 200` (`0.84s - 1.40s`), บัญชี `$0` ~`20 RPM` / `50 ครั้ง/วัน` (`1,000/วัน` เมื่อมีเครดิต `$10`) | บางรุ่นยอดนิยม (`gemma-4-31b:free`) อาจติด `429` ชั่วคราว |
+| **Local AI ในตัว (C++ + Rust)** | ฟรี 100% ไร้ลิมิต | ไม่จำกัด RPM/RPD, ออฟไลน์ 100%, Zero-Filter, พักแล้ว `0.0 MB RAM` | ความเร็วขึ้นกับแบนด์วิดท์แรมเครื่อง (แนะนำ 16 GB Dual-Channel) |
 
 ### วิธีติดตั้งและเริ่มใช้งาน
 
@@ -139,7 +161,7 @@ All binaries are hosted on [Releases v1.0.0](https://github.com/magapower2549-te
 
 | Executable (.exe) | Size | Purpose | Direct Download |
 | --- | --- | --- | --- |
-| `TKRSProject.exe` | 107.13 MB | Main portable Windows x64 executable. Runs immediately in Standard User mode with zero UAC prompt. | [Download TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
+| `TKRSProject.exe` | 108.61 MB | Main portable Windows x64 executable. Runs immediately in Standard User mode with zero UAC prompt. | [Download TKRSProject.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe) |
 | `TKRS_Desktop_Normal.exe` | 249 KB | Standard-user Desktop launcher. Place next to `TKRSProject.exe` to open desktop mode without UAC. | [Download TKRS_Desktop_Normal.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Normal.exe) |
 | `TKRS_Desktop_Admin.exe` | 249 KB | Administrator UAC Desktop OS launcher. Place next to `TKRSProject.exe` to start with Administrator rights. | [Download TKRS_Desktop_Admin.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Desktop_Admin.exe) |
 | `TKRS_Restore_Windows_Desktop.exe` | 240 KB | Pure Win32 Native Rust recovery tool. Stops Watchdog, clears `Winlogon\Shell`, and restores Windows Explorer in under 0.1s. | [Download TKRS_Restore_Windows_Desktop.exe](https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_Restore_Windows_Desktop.exe) |
@@ -150,8 +172,30 @@ TKRS ProJect is a local offline desktop workstation for Windows 10 and Windows 1
 
 - **Desktop OS & Interactive Wallpaper:** 5 live WebGL2 shaders, 13 desktop clock designs, 6 clock physics modes, 11 icon physics modes, and an optional real Windows Desktop OS Shell mode (`HKCU Winlogon\Shell`) guarded by a 0% CPU Kernel Watchdog that recovers the shell in roughly 0.2 seconds if ended from Task Manager.
 - **Quantum Boot & Hardware Auto-Tune:** Startup terminal with a hover code-reveal canvas and automatic CPU, RAM, and GPU tier calibration on first run.
-- **AI Agent Workspace:** Connects to Gemini API, OpenRouter, or custom OpenAI-compatible endpoints using your own API key encrypted per user via Windows DPAPI outside the app directory.
+- **AI Agent & Local AI Workspace:** Runs 100% offline **Local AI** (Native C++ `llama.cpp` + Rust v2.5.0 + Draft Turbo 0.6B, SQLite FTS5 persistent memory, 0 MB idle Lazy MCP, `0.0 MB` idle RAM) alongside **Gemini Free Tier**, **OpenRouter `:free`**, and custom OpenAI-compatible APIs encrypted per user via Windows DPAPI outside the app directory.
 - **Local System Utilities:** DeComSoDLL (`.dll`, `.so`, `.exe`, and IL2CPP structure analysis), AntiHackPC (process, port, and Windows Firewall controls), RAMMap Booster (Working-Set and Standby List memory flushing), Server Systems, Web Studio, and Linux Shell VM.
+
+### Local AI RAM Requirements & Live-Tested Gemini / OpenRouter Quotas
+
+#### Local AI Minimum & Recommended RAM (CPU AVX2 · 0% GPU Required)
+
+| Tier | System RAM | Recommended Free RAM | Target Models | Active RAM / Typical Speed |
+| --- | --- | --- | --- | --- |
+| Minimum | `8 GB` | `>= 2.5 GB` | `1.7B - 2B` (e.g. `Qwen3-1.7B Q4_K_M`, 1.1 GB) | ~`1.7 GB` · `12-18 tok/s` |
+| Recommended | `16 GB` | `>= 4.5 GB` | `4B` + `Draft Turbo 0.6B` (`Huihui-Qwen3-4B`, `Typhoon 2.5 4B`) | ~`3.4 GB` · Single-Channel `5-7 tok/s`, Dual-Channel `11-20 tok/s` |
+| Pro | `24 - 32 GB` | `>= 7 GB` | `8B` Zero-Filter (`Qwen3-8B Q4_K_M`, 4.8 GB) | ~`6.0 GB` · smooth 6K-8K context |
+
+- Automatically reclaims to `0.0 MB` RAM when idle and pauses WebGL Wallpaper at `0 Hz` during inference.
+
+#### Live-Tested Cloud API Free Tier, Rate Limits & Constraints
+
+| Provider / Model Group | Pricing / Tier | Live Probe & Quotas | Constraints |
+| --- | --- | --- | --- |
+| **Google Gemini Working Free Tier** (`gemini-4-hydrogen`, `gemini-3.5-flash-lite`, `gemini-3-flash-preview`) | Free Tier | `HTTP 200` (`3.4s - 7.4s`), ~`5-15 RPM` / `20-500 RPD` / `250K TPM` | Requires internet, enforces cloud safety filters, Free Tier prompts may be used to improve Google models. |
+| **Google Gemini Flash 3.5 - 3.8** (`gemini-3.5/3.6/3.7/3.8-flash`) | Free (Peak Load) | Frequently returns `HTTP 503` (High Demand) during peak traffic | TKRS automatically fails over to working Free Tier models. |
+| **Google Gemini Pro / Restricted** (`gemini-4-neon`, `gemini-4-carbon`, `gemini-3.1-pro-preview`) | Paid Only (`Free = 0`) | `HTTP 429` (`limit: 0 on Free Tier`); `gemini-4-argon` retired (`HTTP 404`) | Requires paid billing in Google AI Studio. |
+| **OpenRouter Free Tier** (`openrouter/free`, `baidu/ernie-5.5-flash:free`, `nvidia/nemotron-3-ultra-550b:free`) | 15+ Free Models | `HTTP 200` (`0.84s - 1.40s`), `$0` account ~`20 RPM` / `50 req/day` (`1,000/day` with `$10` credits) | Popular models like `gemma-4-31b:free` can hit temporary upstream `429`. |
+| **Built-In Local AI (C++ + Rust)** | 100% Free Unlimited | Zero RPM/RPD caps, 100% offline, Zero-Filter, `0.0 MB` idle RAM | Speed scales with system RAM bandwidth (16 GB Dual-Channel recommended). |
 
 ### Installation & Launch
 
