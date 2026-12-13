@@ -1,22 +1,23 @@
 {
-  "version": "2.9.1",
+  "version": "2.9.2",
   "release_date": "2026-12-14",
   "release_page_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/tag/v1.0.0",
-  "title_th": "TKRS ProJect OS v2.9.1 — Web Studio แนวนอน · Server Connect สะอาด · Direct Beta Auto-Updater",
-  "title_en": "TKRS ProJect OS v2.9.1 — Web Studio Landscape · Clean Server Connect · Direct Beta Auto-Updater",
-  "summary_th": "เพิ่มปุ่มสลับหน้าจอมือถือ/iPad แนวตั้ง-แนวนอนใน Web Studio (รองรับทุกจอแยก), ปรับ Server Connect ให้สะอาดไร้โปรแกรมผูกติดพร้อมแก้ไข/ลบได้ทุกรายการ, เชื่อม Auto-Updater ตรงกับคลัง TKRS-DesktopOS-Beta และปรับปรุงเอนจินแกะเว็บไซต์",
-  "summary_en": "Adds Portrait/Landscape rotation in Web Studio across all split panes, makes Server Connect clean with universal Edit/Delete for every entry, links Auto-Updater directly to TKRS-DesktopOS-Beta, and upgrades WebsiteDecompilerEngine transport & diagnostics.",
+  "colab_notebook_url": "https://colab.research.google.com/github/magapower2549-tech/TKRS-DesktopOS-Beta/blob/main/TKRS_Colab_GPU_Server.ipynb",
+  "title_th": "TKRS ProJect OS v2.9.2 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
+  "title_en": "TKRS ProJect OS v2.9.2 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
+  "summary_th": "เพิ่มโหมด Hybrid GPU+CPU (Vulkan) สำหรับโน้ตบุ๊กการ์ดจอออนบอร์ด, ปุ่ม Auto โปรเจกต์ ขยายรอบสร้างหลายไฟล์+รันเทสต์แก้บั๊กอัตโนมัติ, เชื่อมต่อ Google Colab Free T4 GPU (14B) พร้อมปุ่มหมุนจอแนวนอน Web Studio และ Server Connect สะอาด",
+  "summary_en": "Adds Hybrid Vulkan GPU+CPU profile for iGPU laptops, Auto Project Builder multi-file test/fix loop, 1-click Google Colab Free T4 GPU (14B) bridge, Web Studio landscape rotation, and clean Server Connect.",
   "highlights_th": [
-    "Web Studio รองรับปุ่มสลับแนวตั้ง / แนวนอน (Portrait / Landscape) สำหรับมือถือ iOS, Android และ iPad ทั้งแถบหลักและรายจอแยก 1/2/3 จอ",
-    "Server Connect สะอาด 100% ไม่มีโปรแกรมอื่นผูกติด ผู้ใช้ทุกเครื่องเพิ่มระบบเอง แก้ไข หรือลบได้ทุกรายการ",
-    "ระบบแจ้งเตือนและติดตั้งอัปเดตเชื่อมตรงกับไฟล์ version.json ในคลังสาธารณะ TKRS-DesktopOS-Beta พร้อม Update Log ไทย/อังกฤษ",
-    "หน้า AI Agent สไตล์ Antigravity เลือกโมเดลและ Thinking Effort พร้อมรวมโมเดล Local AI แบบพกพาใน AiLocalModel ทั้ง Windows และ Linux"
+    "โหมด Local AI Hybrid GPU+CPU (Vulkan): แบ่งเลเยอร์ลงการ์ดจออัตโนมัติ (เช่น 18 เลเยอร์บน AMD/Intel iGPU) เร่งอ่านโค้ด 2-4x โดยหน้าจอไม่กระตุก พร้อมแค็ตตาล็อก Qwen2.5-Coder 3B/7B",
+    "โหมด Auto โปรเจกต์ ในหน้า AI Agent: ขยายรอบทำงานอัตโนมัติ (Local 16 รอบ / Cloud-Colab 28 รอบ) วางแผน สร้างหลายไฟล์ รันเทสต์และแก้บั๊กวนซ้ำจนผ่าน",
+    "รองรับเชื่อม Google Colab Free T4 GPU (14B) ใน 1 คลิก พร้อมไฟล์โน้ตบุ๊ก TKRS_Colab_GPU_Server.ipynb (Qwen2.5-Coder-14B / Qwen3-14B + LoRA Export GGUF)",
+    "Web Studio หมุนจอแนวตั้ง/แนวนอนได้ทุกจอแยก 1/2/3 จอ, Server Connect สะอาดแก้ไข/ลบได้ทุกตัว และ Auto-Updater เชื่อมตรงกับ TKRS-DesktopOS-Beta"
   ],
   "highlights_en": [
-    "Web Studio Portrait/Landscape rotation toggle for iOS, Android, and iPad across main toolbar and independent 1/2/3 split panes",
-    "Clean Server Connect with zero pre-bundled third-party programs and full Edit/Delete controls on every user-added service",
-    "Auto-Updater manifest linked directly to public TKRS-DesktopOS-Beta repo with bilingual TH/EN release notes and privilege picker",
-    "Antigravity-style AI Agent with inline Model/Thinking controls and portable AiLocalModel hub across Windows and Linux"
+    "Hybrid Vulkan GPU+CPU Local AI profile with automatic iGPU layer balancing (18 layers on 16 GB iGPU) plus Qwen2.5-Coder 3B/7B catalog entries",
+    "Auto Project Builder toggle in AI Agent (16 turns Local / 28 turns Cloud-Colab) with multi-file planning, real test execution, and auto-fix loop",
+    "1-click Google Colab Free T4 GPU (14B) preset and TKRS_Colab_GPU_Server.ipynb notebook (Qwen2.5-Coder-14B / Qwen3-14B + Unsloth LoRA GGUF export)",
+    "Web Studio Portrait/Landscape rotation across split panes, clean Server Connect CRUD, and direct TKRS-DesktopOS-Beta auto-updater"
   ],
   "fixes_th": [
     "ปรับปรุง WebsiteDecompilerEngine: ใช้ Chrome User-Agent, รองรับ gzip/deflate, CookieJar, Retry อัตโนมัติ และระบุ IP จาก DNS เมื่อการเชื่อมต่อหมดเวลา",
@@ -32,16 +33,16 @@
     "windows": {
       "file_name": "TKRSProject.exe",
       "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "size_bytes": 119067736,
-      "size_label": "113.55 MB",
-      "sha256": "4840697e2b54ebaae38bcdaa20ce340e31cb620422e6c6f02473a500e68d19ba"
+      "size_bytes": 118912087,
+      "size_label": "113.40 MB",
+      "sha256": "4bb604a9d6535f53a6eed9fcb69036adc2bc00685a4cb8e09df20a85db061450"
     },
     "linux": {
       "file_name": "TKRS_ProJect_Linux.tar.gz",
       "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "size_bytes": 14761128,
+      "size_bytes": 14763778,
       "size_label": "14.08 MB",
-      "sha256": "37b10f636dc963e3e9a7563cb4d6e15eb23afcb8ffa400e191de7681120751ab"
+      "sha256": "8a09ca8cf0d754d849eefdf455e58bd008de4d65e0f99fe41a1422c4bd40f672"
     }
   }
 }
