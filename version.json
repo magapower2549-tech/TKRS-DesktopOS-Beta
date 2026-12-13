@@ -1,44 +1,46 @@
 {
-  "version": "2.9.5",
+  "version": "2.9.6",
   "release_date": "2026-12-14",
-  "title_th": "TKRS ProJect OS v2.9.5 - Zero Background Freeze · Local AI HTTP 400 Auto-Recovery · Unified Error Console",
-  "title_en": "TKRS ProJect OS v2.9.5 - Zero Background Freeze · Local AI HTTP 400 Auto-Recovery · Unified Error Console",
-  "summary_th": "แก้ปัญหาโปรแกรมและ AI หยุดทำงานเมื่อสลับไปใช้แอปอื่นเป็นเวลานาน, แก้ Local AI ค้างและ HTTP Error 400 บนโมเดล 3B/4B พร้อมส่งทุกข้อผิดพลาดเบื้องหลังของ AI Agent และ Local AI เข้าแผง >_ Console แบบเรียลไทม์",
-  "summary_en": "Fixes background throttling/suspension when switching apps, resolves Local AI HTTP 400 context/tool errors on 3B/4B models, and pipes all background AI Agent and Local AI errors directly into the >_ Console drawer.",
+  "title_th": "TKRS ProJect OS v2.9.6 - AI Agent v3 Multi-Chat · Playwright Browser Tool · Rust RAM Clear & GPU Wallpaper Auto-Recovery",
+  "title_en": "TKRS ProJect OS v2.9.6 - AI Agent v3 Multi-Chat · Playwright Browser Tool · Rust RAM Clear & GPU Wallpaper Auto-Recovery",
+  "summary_th": "โฉมใหม่หน้าต่าง AI Agent v3 รองรับหลายห้องแชท (+ แชทใหม่), เห็นการคิดและเครื่องมือที่กำลังรันสด, เพิ่มเครื่องมือควบคุมเบราว์เซอร์จริง (Playwright/Google), Thinking Effort จริงแยกตามโมเดล พร้อมแก้ Wallpaper ค้างสีเขียวหลัง GPU 100% และเคลียร์ RAM ระดับ Rust Native",
+  "summary_en": "Redesigned AI Agent v3 workstation with multi-chat threads, live thinking & real-time tool execution cards, built-in Playwright Chromium browser automation, per-model Thinking Effort, WebGL2 GPU recovery for Home wallpapers, and faster Rust sandbox-safe RAM trimming.",
   "highlights_th": [
-    "ทำงานต่อเนื่อง 100% เมื่อสลับไปโปรแกรมอื่น: ปลด EcoQoS บน tkrs_backend และคง WebView2 MemoryUsageTargetLevel.Normal ตลอดเวลา พร้อมคืนการเชื่อมต่อ SSE และ Console Log อัตโนมัติเมื่อกลับเข้าหน้าต่าง",
-    "บังคับ NORMAL_PRIORITY_CLASS ให้ llama-server.exe บน Windows และยืดเวลา Auto-Idle Unload เป็น 15 นาทีพร้อมต่ออายุอัตโนมัติระหว่างประมวลผลยาว",
-    "ระบบกู้คืน Local AI HTTP 400 อัตโนมัติ: บีบอัดบริบทและคำนวณ max_tokens ตาม n_ctx จริง, แปลง role='tool' เป็นข้อความมาตรฐานตอน Retry, ค้นหา Skill ใกล้เคียงอัตโนมัติเมื่อ load_skill สะกดไม่ตรง และแสดงข้อความผิดพลาดจริงจากเซิร์ฟเวอร์",
-    "Unified Error Console: เชื่อม Error เบื้องหลังทั้งหมดของ AI Agent, Local AI, llama-server stderr และการดาวน์โหลดโมเดลเข้าสู่ปุ่ม >_ Console มุมซ้ายล่างพร้อมป้ายนับจำนวน Error สด"
+    "หน้าต่าง AI Agent v3 โฉมใหม่: ปุ่ม + แชทใหม่ สลับได้หลายห้องสนทนาพร้อมบันทึกถาวร แยกแถบซ้ายเป็น 3 แท็บ (แชท / สกิล / ระบบ) พื้นผิว Obsidian สะอาดตา ปลอด backdrop-filter",
+    "เห็นการคิดวิเคราะห์สด (Live Thinking เปิดอัตโนมัติขณะคิดพร้อมตัวจับเวลา) และแถวเครื่องมือกำลังรันสด (action_start -> action) พร้อมแสดงภาพแคปหน้าจอเว็บในแชททันที",
+    "เครื่องมือ browser_automate ในตัว: รองรับ playwright-cli (--browser=chromium) และ Playwright Chromium เปิดเว็บ ค้นหา Google คลิก กรอกฟอร์ม และแคปหน้าจอทดสอบเองได้ทั้ง Windows และ Linux",
+    "Thinking Effort จริงตามแต่ละโมเดล: Gemini ส่ง thinking_level + thinking_summaries, OpenRouter ส่ง reasoning.effort (off/low/medium/high/xhigh), Local AI คุม enable_thinking + reasoning_budget ตามตระกูลโมเดล",
+    "เร่งความเร็วเคลียร์ RAM ระดับ Rust Native: เข้าถึง msedgewebview2.exe ใน Chromium Sandbox ด้วย PROCESS_QUERY_LIMITED_INFORMATION + ล้างแคช Telemetry ทันที + สั่ง C# Flush แคช 180ms แล้วคืน Normal"
   ],
   "highlights_en": [
-    "Always-live background execution: removes EcoQoS throttling from tkrs_backend, keeps WebView2 MemoryUsageTargetLevel.Normal, and auto-recovers SSE and Console Log on window focus",
-    "Launches llama-server.exe at NORMAL_PRIORITY_CLASS on Windows with 15-minute idle timeout and active inference keep-alive",
-    "Automatic Local AI HTTP 400 recovery: dynamic n_ctx token budgeting, plain-text tool flattening on retry, fuzzy skill suggestions in load_skill, and full server error body reporting",
-    "Unified Error Console: pipes all AI Agent, Local AI, llama-server stderr, and model download errors straight into the bottom-left >_ Console drawer with live error badges"
+    "Redesigned AI Agent v3 workstation with persistent multi-chat threads (+ New Chat) and 3-tab sidebar (Chats / Skills / System) on clean zero-blur Obsidian surfaces",
+    "Live auto-expanded Thinking stream with real-time timer plus action_start -> action live execution cards with inline browser screenshot previews",
+    "Built-in browser_automate tool powered by playwright-cli (--browser=chromium) & Playwright Chromium for real Google/web browsing, clicking, DOM inspection, and screenshots on Windows & Linux",
+    "Real per-model Thinking Effort mapping across Gemini, OpenRouter, and Local AI models with clear capability indicators",
+    "Upgraded native Rust RAM trimmer with PROCESS_QUERY_LIMITED_INFORMATION for sandboxed WebView2 processes, instant telemetry cache invalidation, and WebGL2 contextrestored self-healing"
   ],
   "fixes_th": [
-    "แก้สาเหตุที่ทุกโมดูลและ AI หยุดชะงักเมื่อสลับไปโปรแกรมอื่นนานๆ จากการตั้ง MemoryUsageTargetLevel.Low และ EcoQoS บน Backend",
-    "แก้ Local AI (เช่น qwen2.5-coder-3b) เกิด HTTP Error 400: Bad Request ในรอบที่ 2 จาก content: null, Context Overflow และการยิงซ้ำที่ยังค้าง role='tool'",
-    "แก้ปัญหาข้อผิดพลาดเบื้องหลังไม่แสดงใน >_ Console และป้องกันโมเดล 3B วนเรียก load_skill ไม่รู้จบในโหมดแชทปกติ"
+    "แก้บั๊ก Wallpaper หน้าแรกหายและค้างเป็นพื้นหลังสีเขียวเมื่อ GPU โหลด 100% / TDR ด้วยระบบกู้คืน webglcontextrestored + สร้าง Canvas ใหม่อัตโนมัติและคืนวิดีโอหลัง Local AI ปล่อย GPU",
+    "แก้ปุ่มเคลียร์ RAM กดไม่ทำงานและค่า RAM ค้าง (637 MB) โดยเพิ่ม Try/Catch + C# TrimHostRamInteractiveAsync + Rust sandbox-safe EmptyWorkingSet + รีเฟรช Telemetry ทันที",
+    "คงแก้ปัญหาสลับหน้าต่างแล้วค้าง, Local AI HTTP 400 Auto-Recovery และ Unified Error Console จาก v2.9.5 ครบทั้งหมด"
   ],
   "fixes_en": [
-    "Fixed background freeze across AI Agent and backend modules caused by WebView2 Low memory mode and EcoQoS on tkrs_backend",
-    "Fixed Local AI Turn 2 HTTP Error 400: Bad Request caused by null assistant content, context overflow, and unflattened tool roles during retry",
-    "Fixed missing background errors in >_ Console and capped redundant tool-call loops on small local models in standard chat mode"
+    "Fixed Home wallpaper turning solid green after 100% GPU load / TDR via webglcontextrestored + automatic dead-canvas replacement and post-AI video resume",
+    "Fixed unresponsive RAM Clear button and frozen RAM readout via C# interactive cache flush, Rust sandbox-safe EmptyWorkingSet, and immediate telemetry refresh",
+    "Includes all v2.9.5 zero-background-freeze, Local AI HTTP 400 recovery, and Unified Error Console fixes"
   ],
   "downloads": {
     "windows": {
       "filename": "TKRSProject.exe",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "sha256": "16aa7ba7d2e5955ba9c22eecb110c3dcd09deb2b5daeef04bdae8a37c7030ac2",
-      "size_bytes": 129693721
+      "sha256": "e4ce2aa8c4866fdc70fdc249df91651e56e6861149d75b626e2fd6059c9dbb07",
+      "size_bytes": 129858795
     },
     "linux": {
       "filename": "TKRS_ProJect_Linux.tar.gz",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "sha256": "2861ffacd40ee389c68d95152b75b579842c2a05721799795ea4b2146297dfdd",
-      "size_bytes": 14770294
+      "sha256": "98615348540d8bd0763256a82219edc590b7814366342e90691ecb543381a6e7",
+      "size_bytes": 14779479
     }
   }
 }
