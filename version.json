@@ -32,16 +32,16 @@
     "windows": {
       "file_name": "TKRSProject.exe",
       "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "size_bytes": 119153712,
-      "size_label": "113.63 MB",
-      "sha256": "072aff451409b1ec277b66c7b848cc7de2167fa9e162df1545e91387d4158b00"
+      "size_bytes": 119067736,
+      "size_label": "113.55 MB",
+      "sha256": "4840697e2b54ebaae38bcdaa20ce340e31cb620422e6c6f02473a500e68d19ba"
     },
     "linux": {
       "file_name": "TKRS_ProJect_Linux.tar.gz",
       "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "size_bytes": 14764049,
+      "size_bytes": 14761128,
       "size_label": "14.08 MB",
-      "sha256": "de1f1cdba44a8d0ec41f217e7d70637fca517b161a160ab11e9f57d22eed6788"
+      "sha256": "37b10f636dc963e3e9a7563cb4d6e15eb23afcb8ffa400e191de7681120751ab"
     }
   }
 }
