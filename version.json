@@ -1,0 +1,47 @@
+{
+  "version": "2.9.1",
+  "release_date": "2026-12-14",
+  "release_page_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/tag/v1.0.0",
+  "title_th": "TKRS ProJect OS v2.9.1 — Web Studio แนวนอน · Server Connect สะอาด · Direct Beta Auto-Updater",
+  "title_en": "TKRS ProJect OS v2.9.1 — Web Studio Landscape · Clean Server Connect · Direct Beta Auto-Updater",
+  "summary_th": "เพิ่มปุ่มสลับหน้าจอมือถือ/iPad แนวตั้ง-แนวนอนใน Web Studio (รองรับทุกจอแยก), ปรับ Server Connect ให้สะอาดไร้โปรแกรมผูกติดพร้อมแก้ไข/ลบได้ทุกรายการ, เชื่อม Auto-Updater ตรงกับคลัง TKRS-DesktopOS-Beta และปรับปรุงเอนจินแกะเว็บไซต์",
+  "summary_en": "Adds Portrait/Landscape rotation in Web Studio across all split panes, makes Server Connect clean with universal Edit/Delete for every entry, links Auto-Updater directly to TKRS-DesktopOS-Beta, and upgrades WebsiteDecompilerEngine transport & diagnostics.",
+  "highlights_th": [
+    "Web Studio รองรับปุ่มสลับแนวตั้ง / แนวนอน (Portrait / Landscape) สำหรับมือถือ iOS, Android และ iPad ทั้งแถบหลักและรายจอแยก 1/2/3 จอ",
+    "Server Connect สะอาด 100% ไม่มีโปรแกรมอื่นผูกติด ผู้ใช้ทุกเครื่องเพิ่มระบบเอง แก้ไข หรือลบได้ทุกรายการ",
+    "ระบบแจ้งเตือนและติดตั้งอัปเดตเชื่อมตรงกับไฟล์ version.json ในคลังสาธารณะ TKRS-DesktopOS-Beta พร้อม Update Log ไทย/อังกฤษ",
+    "หน้า AI Agent สไตล์ Antigravity เลือกโมเดลและ Thinking Effort พร้อมรวมโมเดล Local AI แบบพกพาใน AiLocalModel ทั้ง Windows และ Linux"
+  ],
+  "highlights_en": [
+    "Web Studio Portrait/Landscape rotation toggle for iOS, Android, and iPad across main toolbar and independent 1/2/3 split panes",
+    "Clean Server Connect with zero pre-bundled third-party programs and full Edit/Delete controls on every user-added service",
+    "Auto-Updater manifest linked directly to public TKRS-DesktopOS-Beta repo with bilingual TH/EN release notes and privilege picker",
+    "Antigravity-style AI Agent with inline Model/Thinking controls and portable AiLocalModel hub across Windows and Linux"
+  ],
+  "fixes_th": [
+    "ปรับปรุง WebsiteDecompilerEngine: ใช้ Chrome User-Agent, รองรับ gzip/deflate, CookieJar, Retry อัตโนมัติ และระบุ IP จาก DNS เมื่อการเชื่อมต่อหมดเวลา",
+    "ลด False Positive ใน AntiHackPC สำหรับ LDPlayer, Gradle, Rust/Cargo, OneDrive และไฟล์ภายใน TKRS เอง",
+    "แก้อาการ Wallpaper ค้างหลังไม่ขยับเมาส์, แก้ Failed to fetch ใน Boost PC และแก้การเลื่อนแชท AI Agent"
+  ],
+  "fixes_en": [
+    "Upgraded WebsiteDecompilerEngine with desktop Chrome User-Agent, gzip/deflate decoding, CookieJar, retry, and DNS IP timeout diagnostics",
+    "Eliminated AntiHackPC false positives for LDPlayer, Gradle, Rust/Cargo, OneDrive self-updates, and TKRS internal modules",
+    "Fixed idle wallpaper freeze, Boost PC Failed to fetch errors, and AI Agent chat scroll lock"
+  ],
+  "assets": {
+    "windows": {
+      "file_name": "TKRSProject.exe",
+      "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
+      "size_bytes": 119153712,
+      "size_label": "113.63 MB",
+      "sha256": "072aff451409b1ec277b66c7b848cc7de2167fa9e162df1545e91387d4158b00"
+    },
+    "linux": {
+      "file_name": "TKRS_ProJect_Linux.tar.gz",
+      "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
+      "size_bytes": 14764049,
+      "size_label": "14.08 MB",
+      "sha256": "de1f1cdba44a8d0ec41f217e7d70637fca517b161a160ab11e9f57d22eed6788"
+    }
+  }
+}
