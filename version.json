@@ -1,52 +1,44 @@
 {
-  "version": "2.9.4",
+  "version": "2.9.5",
   "release_date": "2026-12-14",
-  "release_page_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/tag/v1.0.0",
-  "colab_notebook_url": "https://colab.research.google.com/github/magapower2549-tech/TKRS-DesktopOS-Beta/blob/main/TKRS_Colab_GPU_Server.ipynb",
-  "title_th": "TKRS ProJect OS v2.9.4 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
-  "title_en": "TKRS ProJect OS v2.9.4 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
-  "summary_th": "เพิ่มโหมด Hybrid GPU+CPU (Vulkan) สำหรับโน้ตบุ๊กการ์ดจอออนบอร์ด, ปุ่ม Auto โปรเจกต์ ขยายรอบสร้างหลายไฟล์+รันเทสต์แก้บั๊กอัตโนมัติ, เชื่อมต่อ Google Colab Free T4 GPU (14B) พร้อมปุ่มหมุนจอแนวนอน Web Studio และ Server Connect สะอาด",
-  "summary_en": "Adds Hybrid Vulkan GPU+CPU profile for iGPU laptops, Auto Project Builder multi-file test/fix loop, 1-click Google Colab Free T4 GPU (14B) bridge, Web Studio landscape rotation, and clean Server Connect.",
+  "title_th": "TKRS ProJect OS v2.9.5 - Zero Background Freeze · Local AI HTTP 400 Auto-Recovery · Unified Error Console",
+  "title_en": "TKRS ProJect OS v2.9.5 - Zero Background Freeze · Local AI HTTP 400 Auto-Recovery · Unified Error Console",
+  "summary_th": "แก้ปัญหาโปรแกรมและ AI หยุดทำงานเมื่อสลับไปใช้แอปอื่นเป็นเวลานาน, แก้ Local AI ค้างและ HTTP Error 400 บนโมเดล 3B/4B พร้อมส่งทุกข้อผิดพลาดเบื้องหลังของ AI Agent และ Local AI เข้าแผง >_ Console แบบเรียลไทม์",
+  "summary_en": "Fixes background throttling/suspension when switching apps, resolves Local AI HTTP 400 context/tool errors on 3B/4B models, and pipes all background AI Agent and Local AI errors directly into the >_ Console drawer.",
   "highlights_th": [
-    "โหมด Local AI Hybrid GPU+CPU (Vulkan): แบ่งเลเยอร์ลงการ์ดจออัตโนมัติ (เช่น 18 เลเยอร์บน AMD/Intel iGPU) เร่งอ่านโค้ด 2-4x โดยหน้าจอไม่กระตุก พร้อมแค็ตตาล็อก Qwen2.5-Coder 3B/7B",
-    "โหมด Auto โปรเจกต์ ในหน้า AI Agent: ขยายรอบทำงานอัตโนมัติ (Local 16 รอบ / Cloud-Colab 28 รอบ) วางแผน สร้างหลายไฟล์ รันเทสต์และแก้บั๊กวนซ้ำจนผ่าน",
-    "รองรับเชื่อม Google Colab Free T4 GPU (14B) ใน 1 คลิก พร้อมไฟล์โน้ตบุ๊ก TKRS_Colab_GPU_Server.ipynb (Qwen2.5-Coder-14B / Qwen3-14B + LoRA Export GGUF)",
-    "Web Studio หมุนจอแนวตั้ง/แนวนอนได้ทุกจอแยก 1/2/3 จอ, Server Connect สะอาดแก้ไข/ลบได้ทุกตัว และ Auto-Updater เชื่อมตรงกับ TKRS-DesktopOS-Beta"
+    "ทำงานต่อเนื่อง 100% เมื่อสลับไปโปรแกรมอื่น: ปลด EcoQoS บน tkrs_backend และคง WebView2 MemoryUsageTargetLevel.Normal ตลอดเวลา พร้อมคืนการเชื่อมต่อ SSE และ Console Log อัตโนมัติเมื่อกลับเข้าหน้าต่าง",
+    "บังคับ NORMAL_PRIORITY_CLASS ให้ llama-server.exe บน Windows และยืดเวลา Auto-Idle Unload เป็น 15 นาทีพร้อมต่ออายุอัตโนมัติระหว่างประมวลผลยาว",
+    "ระบบกู้คืน Local AI HTTP 400 อัตโนมัติ: บีบอัดบริบทและคำนวณ max_tokens ตาม n_ctx จริง, แปลง role='tool' เป็นข้อความมาตรฐานตอน Retry, ค้นหา Skill ใกล้เคียงอัตโนมัติเมื่อ load_skill สะกดไม่ตรง และแสดงข้อความผิดพลาดจริงจากเซิร์ฟเวอร์",
+    "Unified Error Console: เชื่อม Error เบื้องหลังทั้งหมดของ AI Agent, Local AI, llama-server stderr และการดาวน์โหลดโมเดลเข้าสู่ปุ่ม >_ Console มุมซ้ายล่างพร้อมป้ายนับจำนวน Error สด"
   ],
   "highlights_en": [
-    "Hybrid Vulkan GPU+CPU Local AI profile with automatic iGPU layer balancing (18 layers on 16 GB iGPU) plus Qwen2.5-Coder 3B/7B catalog entries",
-    "Auto Project Builder toggle in AI Agent (16 turns Local / 28 turns Cloud-Colab) with multi-file planning, real test execution, and auto-fix loop",
-    "1-click Google Colab Free T4 GPU (14B) preset and TKRS_Colab_GPU_Server.ipynb notebook (Qwen2.5-Coder-14B / Qwen3-14B + Unsloth LoRA GGUF export)",
-    "Web Studio Portrait/Landscape rotation across split panes, clean Server Connect CRUD, and direct TKRS-DesktopOS-Beta auto-updater"
+    "Always-live background execution: removes EcoQoS throttling from tkrs_backend, keeps WebView2 MemoryUsageTargetLevel.Normal, and auto-recovers SSE and Console Log on window focus",
+    "Launches llama-server.exe at NORMAL_PRIORITY_CLASS on Windows with 15-minute idle timeout and active inference keep-alive",
+    "Automatic Local AI HTTP 400 recovery: dynamic n_ctx token budgeting, plain-text tool flattening on retry, fuzzy skill suggestions in load_skill, and full server error body reporting",
+    "Unified Error Console: pipes all AI Agent, Local AI, llama-server stderr, and model download errors straight into the bottom-left >_ Console drawer with live error badges"
   ],
   "fixes_th": [
-    "ปรับปรุง WebsiteDecompilerEngine: ใช้ Chrome User-Agent, รองรับ gzip/deflate, CookieJar, Retry อัตโนมัติ และระบุ IP จาก DNS เมื่อการเชื่อมต่อหมดเวลา",
-    "ลด False Positive ใน AntiHackPC สำหรับ LDPlayer, Gradle, Rust/Cargo, OneDrive และไฟล์ภายใน TKRS เอง",
-    "แก้อาการ Wallpaper ค้างหลังไม่ขยับเมาส์, แก้ Failed to fetch ใน Boost PC และแก้การเลื่อนแชท AI Agent",
-    "ตัดแจ้งเตือนผิดพลาด (False Positive) ของ Windows Defender (MsMpEng/MpDefenderCoreService/DefenderAiPlatformHost) และ MCP Server ของ IDE/TKRS ในโหมด Single-EXE",
-    "เพิ่มระบบ Retry 3 รอบใน AI Agent และป้องกัน --smoke-test ปิดแบ็กเอนด์หน้าจอหลัก"
+    "แก้สาเหตุที่ทุกโมดูลและ AI หยุดชะงักเมื่อสลับไปโปรแกรมอื่นนานๆ จากการตั้ง MemoryUsageTargetLevel.Low และ EcoQoS บน Backend",
+    "แก้ Local AI (เช่น qwen2.5-coder-3b) เกิด HTTP Error 400: Bad Request ในรอบที่ 2 จาก content: null, Context Overflow และการยิงซ้ำที่ยังค้าง role='tool'",
+    "แก้ปัญหาข้อผิดพลาดเบื้องหลังไม่แสดงใน >_ Console และป้องกันโมเดล 3B วนเรียก load_skill ไม่รู้จบในโหมดแชทปกติ"
   ],
   "fixes_en": [
-    "Upgraded WebsiteDecompilerEngine with desktop Chrome User-Agent, gzip/deflate decoding, CookieJar, retry, and DNS IP timeout diagnostics",
-    "Eliminated AntiHackPC false positives for LDPlayer, Gradle, Rust/Cargo, OneDrive self-updates, and TKRS internal modules",
-    "Fixed idle wallpaper freeze, Boost PC Failed to fetch errors, and AI Agent chat scroll lock",
-    "Eliminated Single-EXE AntiHackPC false positives for Windows Defender platform binaries and IDE/TKRS MCP servers",
-    "Added 3x auto-retry on AI Agent job start and protected live desktop backend during --smoke-test"
+    "Fixed background freeze across AI Agent and backend modules caused by WebView2 Low memory mode and EcoQoS on tkrs_backend",
+    "Fixed Local AI Turn 2 HTTP Error 400: Bad Request caused by null assistant content, context overflow, and unflattened tool roles during retry",
+    "Fixed missing background errors in >_ Console and capped redundant tool-call loops on small local models in standard chat mode"
   ],
-  "assets": {
+  "downloads": {
     "windows": {
-      "file_name": "TKRSProject.exe",
-      "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "size_bytes": 118912566,
-      "size_label": "113.40 MB",
-      "sha256": "2a09842dbf515dac57fae05c5df6b1d4b242c9377ed3d9cc7269f6614d3b038e"
+      "filename": "TKRSProject.exe",
+      "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
+      "sha256": "16aa7ba7d2e5955ba9c22eecb110c3dcd09deb2b5daeef04bdae8a37c7030ac2",
+      "size_bytes": 129693721
     },
     "linux": {
-      "file_name": "TKRS_ProJect_Linux.tar.gz",
-      "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "size_bytes": 14764136,
-      "size_label": "14.08 MB",
-      "sha256": "bfc06aae3e0e5ce1c501ff14235461a41efae0c21daffc9133dd173dabed16ce"
+      "filename": "TKRS_ProJect_Linux.tar.gz",
+      "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
+      "sha256": "2861ffacd40ee389c68d95152b75b579842c2a05721799795ea4b2146297dfdd",
+      "size_bytes": 14770294
     }
   }
 }
