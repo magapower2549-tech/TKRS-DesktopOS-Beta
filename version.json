@@ -1,10 +1,10 @@
 {
-  "version": "2.9.2",
+  "version": "2.9.3",
   "release_date": "2026-12-14",
   "release_page_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/tag/v1.0.0",
   "colab_notebook_url": "https://colab.research.google.com/github/magapower2549-tech/TKRS-DesktopOS-Beta/blob/main/TKRS_Colab_GPU_Server.ipynb",
-  "title_th": "TKRS ProJect OS v2.9.2 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
-  "title_en": "TKRS ProJect OS v2.9.2 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
+  "title_th": "TKRS ProJect OS v2.9.3 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
+  "title_en": "TKRS ProJect OS v2.9.3 — Vulkan Hybrid GPU+CPU AI · Auto Project Builder · Colab T4 GPU",
   "summary_th": "เพิ่มโหมด Hybrid GPU+CPU (Vulkan) สำหรับโน้ตบุ๊กการ์ดจอออนบอร์ด, ปุ่ม Auto โปรเจกต์ ขยายรอบสร้างหลายไฟล์+รันเทสต์แก้บั๊กอัตโนมัติ, เชื่อมต่อ Google Colab Free T4 GPU (14B) พร้อมปุ่มหมุนจอแนวนอน Web Studio และ Server Connect สะอาด",
   "summary_en": "Adds Hybrid Vulkan GPU+CPU profile for iGPU laptops, Auto Project Builder multi-file test/fix loop, 1-click Google Colab Free T4 GPU (14B) bridge, Web Studio landscape rotation, and clean Server Connect.",
   "highlights_th": [
@@ -22,27 +22,29 @@
   "fixes_th": [
     "ปรับปรุง WebsiteDecompilerEngine: ใช้ Chrome User-Agent, รองรับ gzip/deflate, CookieJar, Retry อัตโนมัติ และระบุ IP จาก DNS เมื่อการเชื่อมต่อหมดเวลา",
     "ลด False Positive ใน AntiHackPC สำหรับ LDPlayer, Gradle, Rust/Cargo, OneDrive และไฟล์ภายใน TKRS เอง",
-    "แก้อาการ Wallpaper ค้างหลังไม่ขยับเมาส์, แก้ Failed to fetch ใน Boost PC และแก้การเลื่อนแชท AI Agent"
+    "แก้อาการ Wallpaper ค้างหลังไม่ขยับเมาส์, แก้ Failed to fetch ใน Boost PC และแก้การเลื่อนแชท AI Agent",
+    "เพิ่มระบบ Retry อัตโนมัติ 3 รอบใน AI Agent ป้องกัน TypeError: Failed to fetch และป้องกัน --smoke-test ปิดแบ็กเอนด์หน้าจอหลัก"
   ],
   "fixes_en": [
     "Upgraded WebsiteDecompilerEngine with desktop Chrome User-Agent, gzip/deflate decoding, CookieJar, retry, and DNS IP timeout diagnostics",
     "Eliminated AntiHackPC false positives for LDPlayer, Gradle, Rust/Cargo, OneDrive self-updates, and TKRS internal modules",
-    "Fixed idle wallpaper freeze, Boost PC Failed to fetch errors, and AI Agent chat scroll lock"
+    "Fixed idle wallpaper freeze, Boost PC Failed to fetch errors, and AI Agent chat scroll lock",
+    "Added 3x auto-retry on AI Agent job start to prevent Failed to fetch and protected live desktop backend during --smoke-test"
   ],
   "assets": {
     "windows": {
       "file_name": "TKRSProject.exe",
       "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "size_bytes": 118912087,
-      "size_label": "113.40 MB",
-      "sha256": "4bb604a9d6535f53a6eed9fcb69036adc2bc00685a4cb8e09df20a85db061450"
+      "size_bytes": 118887971,
+      "size_label": "113.38 MB",
+      "sha256": "fbb0cc5392c44d48c03498a1c87b0b35c44e5f5d903b1cde89b94af589df9871"
     },
     "linux": {
       "file_name": "TKRS_ProJect_Linux.tar.gz",
       "download_url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "size_bytes": 14763778,
+      "size_bytes": 14764248,
       "size_label": "14.08 MB",
-      "sha256": "8a09ca8cf0d754d849eefdf455e58bd008de4d65e0f99fe41a1422c4bd40f672"
+      "sha256": "28c6a649d021aa9aacac080e57b25bdb0fefa23a4c34ccf3a774d462d54753b9"
     }
   }
 }
