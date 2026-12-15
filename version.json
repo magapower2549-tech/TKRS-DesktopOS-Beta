@@ -1,42 +1,42 @@
 {
-  "version": "3.0.3",
+  "version": "3.1.0",
   "release_date": "2026-12-16",
-  "title_th": "TKRS ProJect OS v3.0.3 - ปรับขนาดตามแถบงานทั้ง 4 ด้าน · แก้หน้าต่างเลือกไฟล์ Native Windows · AI คิดตอบตรงทันที · สกิล Playwright/Browse พกพา · ล้างแจ้งเตือนเท็จ 100%",
-  "title_en": "TKRS ProJect OS v3.0.3 - 4-Edge Live Taskbar Auto-Fit · Native OS File Picker · Instant Knowledge Thinking · Portable Playwright/Browse Skills · Zero False Alerts",
-  "summary_th": "อัปเดตสำคัญ v3.0.3: แก้หน้าจอ Desktop ให้ยืด-หดตามตำแหน่งแถบงาน Windows ทั้ง 4 ด้าน (ขวา/ซ้าย/บน/ล่าง/Auto-Hide) อัตโนมัติหลัง Windows Update, แทนที่ tkinter ด้วยหน้าต่างเลือกไฟล์/โฟลเดอร์มาตรฐาน Windows Native ใช้ได้ 100% ใน SingleEXE, ล้างป้าย .py/python:stdout ออกจากบันทึก Console, ปรับ AI Agent ให้แยกคำถามความรู้ ('คือใคร'/'คืออะไร') คิดใน <think> แล้วตอบตรงทันทีโดยไม่ค้นไฟล์ในเครื่อง พร้อมสกิล playwright-cli/browse พกพา และล้างแจ้งเตือนเท็จ AntiHackPC ทั้งหมด",
-  "summary_en": "Major v3.0.3 reliability release: real-time Win32 work-area tracking for Right/Left/Top/Bottom/Auto-Hide taskbars after Windows updates, native Windows file/folder picker replacing tkinter in SingleEXE, clean runtime log labels without .py leaks, smart AI intent routing so general knowledge & identity questions think and answer directly without scanning workspace files, portable playwright-cli/browse skill fallbacks, and zero false-positive AntiHackPC alerts.",
+  "title_th": "TKRS ProJect OS v3.1.0 - Omni AI v2: Word หนังสือราชการ/Excel กราฟ · คลังกฎหมายไทย RAG · Windows Computer Use · Universal MCP · Auto-Skill · สิทธิ์เชื่อม Cloud ชั่วคราว",
+  "title_en": "TKRS ProJect OS v3.1.0 - Omni AI v2: Official Word/Excel Docs · Thai Legal RAG · Windows Computer Use · Universal MCP · Auto-Skill · Ephemeral Cloud Grant",
+  "summary_th": "อัปเกรดใหญ่ v3.1.0 (TKRS Omni v2): เพิ่มความสามารถครบวงจรให้ Local AI Fleet 1.7B-7B v2 ทั้งสร้างเอกสาร Word หนังสือราชการไทยหลายหน้า (TH SarabunPSK) และ Excel พร้อมสูตร/กราฟ, คลังประมวลกฎหมายไทยและเอกสาร RAG แบบ SQLite FTS5 นำเข้าไฟล์ PDF/DOCX ถาวรได้เอง, ควบคุมหน้าจอ Windows จริงผ่าน UI Automation + Live Browser Tabs, Universal MCP Client (Stdio + HTTP), ติดตั้งสกิลและแพ็กเกจอัตโนมัติ, ระบบขออนุญาตเชื่อม AI ภายนอกชั่วคราวแล้วตัดอัตโนมัติทันทีหลังจบงาน พร้อมจูน Vulkan HyperTurbo / CPU N-Gram เพิ่มความเร็วสูงสุด +77%",
+  "summary_en": "Major v3.1.0 (TKRS Omni v2) release: multi-page Word & Thai official government documents (TH SarabunPSK), multi-sheet Excel with live formulas and charts, offline Thai Legal & Document RAG (SQLite FTS5 + PDF/DOCX ingestion), Windows UIA Computer Use + live browser tab discovery, Universal MCP Client (stdio + HTTP), automatic skill/package installation, ephemeral single-use external AI connection grants with auto-disconnect, and +77% faster local N-Gram/Vulkan HyperTurbo inference.",
   "highlights_th": [
-    "Desktop Shell ปรับขนาดตามแถบงาน Windows ทั้ง 4 ด้านแบบเรียลไทม์ (SPI_GETWORKAREA + Shell_TrayWnd + WM_SETTINGCHANGE): ย้ายแถบงานไปขวา/ซ้าย/บน/ล่าง ขยายเต็มพื้นที่ว่างด้านล่างและไม่บังแถบงานอีกต่อไป",
-    "หน้าต่างเลือกไฟล์/โฟลเดอร์ Native Windows WinForms STA (/api/system/pick) + Linux Zenity/KDialog: ใช้ได้ 100% ใน SingleEXE ไร้ข้อผิดพลาด No module named 'tkinter'",
-    "AI Agent แยกเจตนาอัจฉริยะ + Thinking จริง: ถาม 'คือใคร' / 'คืออะไร' / คำถามความรู้ โมเดลคิดวิเคราะห์ใน <think> แล้วตอบทันทีโดยไม่เผลอไปสแกนไฟล์ในเครื่อง รองรับรุ่น 1B-8B ครบทุกขนาด (รวม VelocityAgent-3B-VL และ ApexAgent-7B-VL)",
-    "สกิล browse / playwright-cli ทำงานได้ทุกเครื่องทันที: ค้นหา playwright-cli ใน %APPDATA%\\npm, สลับใช้ Chromium/Brave/Chrome/Edge อัตโนมัติ และมีโหมด HTTP Web Reader ในตัวเมื่อเครื่องยังไม่ได้ลง Node/Playwright",
-    "เลือกสภาพแวดล้อมรัน AI 7 รูปแบบพร้อมประวัติสถิติ Min / Max / All-Time Peak tok/s ถาวร และชุด Modelfile พกพาสำหรับนำโมเดล TKRS 1B-8B ไปใช้ใน Ollama / LM Studio / แอปอื่นได้ทันที"
+    "สร้างเอกสาร Microsoft Word (.docx) หลายหน้าและหนังสือราชการไทยมาตรฐาน (บันทึกข้อความ / หนังสือภายนอก ฟอนต์ TH SarabunPSK ขอบกระดาษมาตรฐาน + ตาราง + เลขหน้า) และไฟล์ Excel (.xlsx) หลายชีตพร้อมสูตร =SUM และกราฟแท่ง/เส้น/วงกลม",
+    "คลังความรู้ประมวลกฎหมายไทยและเอกสาร RAG แบบออฟไลน์ (SQLite FTS5): ค้นตัวบท ป.พ.พ., ป.อาญา, พ.ร.บ.คอมพิวเตอร์, คุ้มครองแรงงาน, PDPA และระเบียบงานสารบรรณพร้อมเลขมาตราแม่นยำ และนำเข้า PDF/DOCX/TXT เพิ่มเองถาวรได้ทันที",
+    "Windows Computer Use เต็มรูปแบบ (ui_inspect_screen + ui_interact): อ่านปุ่ม/ช่องข้อความพร้อมพิกัด (cx, cy) จาก Windows UI Automation + แท็บเบราว์เซอร์ที่เปิดอยู่จริง พร้อมคลิก พิมพ์ภาษาไทย/อังกฤษ และส่งคีย์ลัดจริง",
+    "Universal MCP Connect (Stdio JSON-RPC 2.0 + HTTP) + Self-Installing Skills: ติดตั้งสกิลที่ขาดจากคลังสำรอง สร้าง SKILL.md ใหม่ หรือติดตั้งแพ็กเกจ pip/npm เองอัตโนมัติโดยไม่ต้องรอผู้ใช้",
+    "ระบบขออนุญาตเชื่อมต่อ AI ภายนอกชั่วคราว (Gemini / OpenRouter / Custom) เฉพาะงานที่ผู้ใช้กดยืนยัน พร้อมปุ่มตัดการเชื่อมต่อทันทีและระบบตัดกลับสู่ Local AI อัตโนมัติเมื่อจบงาน",
+    "ปรับจูนความเร็ว Local AI ใหม่ (Vulkan HyperTurbo + CPU AVX2 N-Gram Map-K): ลดโหลด Draft ซ้ำซ้อนบนรุ่นเล็ก 1.7B-3B เร่งความเร็วเพิ่มสูงสุด +77% พร้อมป้องกันโปรเซส llama-server.exe ค้างอัตโนมัติ"
   ],
   "highlights_en": [
-    "Real-time 4-edge Windows Taskbar auto-fit (SPI_GETWORKAREA + Shell_TrayWnd + WM_SETTINGCHANGE): moving the taskbar to Right/Left/Top/Bottom fills freed edges and never covers the taskbar",
-    "Native Windows WinForms STA file/folder picker (/api/system/pick) + Linux Zenity/KDialog: works 100% in SingleEXE with zero tkinter dependency",
-    "Smart AI intent routing & real Thinking: identity and general knowledge questions think inside <think> and reply directly without scanning workspace files, covering the full 1B-8B fleet",
-    "Portable browse & playwright-cli skills out-of-the-box: auto-resolves %APPDATA%\\npm playwright-cli, Chromium/Brave/Chrome/Edge, and built-in HTTP web reader fallback",
-    "7-Environment AI Runtime Selector with persistent Min / Max / All-Time Peak tok/s history plus portable Modelfiles for Ollama, LM Studio, and third-party apps"
+    "Multi-page Word (.docx) & Thai official government memo/external letter generator (TH SarabunPSK, tables, page numbers) plus multi-sheet Excel (.xlsx) with formulas and charts",
+    "Offline Thai Legal & Custom Document RAG (SQLite FTS5) with exact statutory section retrieval and permanent PDF/DOCX/TXT ingestion",
+    "Windows UI Automation Computer Use (ui_inspect_screen + ui_interact) with clickable (cx, cy) coordinates, live browser tab inspection, and Unicode typing",
+    "Universal MCP Client (stdio JSON-RPC 2.0 + HTTP) and automatic self-installing skills/packages without waiting for manual setup",
+    "Ephemeral External Cloud AI Grant banner allowing single-task opt-in to Gemini/OpenRouter/Custom with instant disconnect and automatic revocation after completion",
+    "Tuned Vulkan HyperTurbo & CPU AVX2 N-Gram Map-K (+77% faster on 1.7B-3B models) with pre-launch zombie llama-server cleanup"
   ],
   "fixes_th": [
-    "แก้ POST /api/system/pick -> No module named 'tkinter' ใน SingleEXE อย่างถาวรด้วย Native WinForms STA Dialog",
-    "แก้ Desktop Shell เว้นช่องว่างด้านล่างและบังแถบงานเมื่อย้าย Windows Taskbar ไปด้านขวา/ซ้ายหลังอัปเดต Windows",
-    "ล้างป้าย python:stdout และชื่อไฟล์ .py ภายในออกจากระบบบันทึก Console Log เป็น [TKRS_Core · runtime]",
-    "ล้างแจ้งเตือนเท็จ AntiHackPC ทั้ง 4 รายการ: TKRSProject.exe ใน Downloads, GoogleUpdaterTaskUser ใน Registry Run, KuroCat.exe ใน CredentialShield และ Parsec Daemon ใน Program Files"
+    "แก้คอขวด Draft 0.6B บนรุ่นเล็ก 1.7B-2B ที่เคยทำให้ความเร็วตกจาก 12-14 tok/s เหลือ 4-8 tok/s และเพิ่มตัวล้างโปรเซส llama-server ค้างอัตโนมัติ",
+    "แก้ป้ายภาษาไทยของโมเดล Omni v2 ให้คิดและตอบเป็นภาษาไทยล้วนปลอดอักษรจีนปน 100% พร้อมรองรับใช้งานข้ามโปรแกรม (OpenCode / Ollama / CLI)",
+    "แก้การบันทึกรูปแบบเอกสาร Word ใน SingleEXE ด้วยการรวมเทมเพลต python-docx/openpyxl/pypdf เข้าสู่ชุดคอมไพล์ Native Cython"
   ],
   "fixes_en": [
-    "Permanently fixed POST /api/system/pick 'No module named tkinter' in SingleEXE via native WinForms STA dialogs",
-    "Fixed Desktop Shell leaving bottom gap and obscuring Right/Left-docked taskbars after Windows updates",
-    "Removed python:stdout and internal .py filename labels from Console logs in favor of [TKRS_Core · runtime]",
-    "Eliminated 4 AntiHackPC false positives: TKRSProject.exe self-detection in Downloads, GoogleUpdaterTaskUser Registry Run, KuroCat.exe in CredentialShield, and Program Files Parsec Daemon"
+    "Fixed 0.6B speculative draft bottleneck on 1.7B-2B models that halved throughput from 12-14 tok/s to 4-8 tok/s, plus added automatic zombie llama-server cleanup",
+    "Enforced pure Thai output with zero Chinese code-switching in Omni v2 models and full compatibility with external OpenAI/OpenCode CLIs",
+    "Bundled python-docx templates, openpyxl, and pypdf cleanly inside the Native Cython SingleEXE build"
   ],
   "downloads": {
     "windows": {
       "filename": "TKRSProject.exe",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "sha256": "78c0d9e514bb6fa3095c07b0910f7f1ee9c4256dc497f744780f478c619626aa",
-      "size_bytes": 130195910
+      "sha256": "e40b6dfdf37cbd19bcf2f330b13590c828c848579a2e182378ffe5ab11fa0a5f",
+      "size_bytes": 133595579
     }
   }
 }
