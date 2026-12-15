@@ -1,42 +1,40 @@
 {
-  "version": "3.1.0",
+  "version": "3.1.1",
   "release_date": "2026-12-16",
-  "title_th": "TKRS ProJect OS v3.1.0 - Omni AI v2: Word หนังสือราชการ/Excel กราฟ · คลังกฎหมายไทย RAG · Windows Computer Use · Universal MCP · Auto-Skill · สิทธิ์เชื่อม Cloud ชั่วคราว",
-  "title_en": "TKRS ProJect OS v3.1.0 - Omni AI v2: Official Word/Excel Docs · Thai Legal RAG · Windows Computer Use · Universal MCP · Auto-Skill · Ephemeral Cloud Grant",
-  "summary_th": "อัปเกรดใหญ่ v3.1.0 (TKRS Omni v2): เพิ่มความสามารถครบวงจรให้ Local AI Fleet 1.7B-7B v2 ทั้งสร้างเอกสาร Word หนังสือราชการไทยหลายหน้า (TH SarabunPSK) และ Excel พร้อมสูตร/กราฟ, คลังประมวลกฎหมายไทยและเอกสาร RAG แบบ SQLite FTS5 นำเข้าไฟล์ PDF/DOCX ถาวรได้เอง, ควบคุมหน้าจอ Windows จริงผ่าน UI Automation + Live Browser Tabs, Universal MCP Client (Stdio + HTTP), ติดตั้งสกิลและแพ็กเกจอัตโนมัติ, ระบบขออนุญาตเชื่อม AI ภายนอกชั่วคราวแล้วตัดอัตโนมัติทันทีหลังจบงาน พร้อมจูน Vulkan HyperTurbo / CPU N-Gram เพิ่มความเร็วสูงสุด +77%",
-  "summary_en": "Major v3.1.0 (TKRS Omni v2) release: multi-page Word & Thai official government documents (TH SarabunPSK), multi-sheet Excel with live formulas and charts, offline Thai Legal & Document RAG (SQLite FTS5 + PDF/DOCX ingestion), Windows UIA Computer Use + live browser tab discovery, Universal MCP Client (stdio + HTTP), automatic skill/package installation, ephemeral single-use external AI connection grants with auto-disconnect, and +77% faster local N-Gram/Vulkan HyperTurbo inference.",
+  "title_th": "TKRS ProJect OS v3.1.1 - แก้ False Positive AntiHackPC/Auto-YARA + Fast-Path WinVerifyTrust + จูน Omni AI v2 Thinking",
+  "title_en": "TKRS ProJect OS v3.1.1 - Zero False-Positive AntiHackPC/Auto-YARA + WinVerifyTrust Fast-Path + Omni AI v2 Thinking",
+  "summary_th": "อัปเดตสำคัญ v3.1.1: ปิดต้นตอแจ้งเตือนเท็จ (False Positive) ของ AntiHackPC และ Auto-YARA บนไฟล์ที่ลงนามดิจิทัลถูกต้อง (Microsoft CRT, Qt6, BlueStacks/NSIS Uninstaller, Bun และ GitLens/GitKraken CLI), ล้างกฎ Auto-YARA ที่ปนเปื้อน URL ใบรับรอง DigiCert/Entrust ออกทั้งหมด 92 กฎ, เพิ่มการถอดรหัสตรวจคำสั่งจริงให้ PowerShell EDR และเปิดใช้งาน --reasoning-budget อัตโนมัติสำหรับโมเดลตระกูล Omni v2 ครบชุด",
+  "summary_en": "Important v3.1.1 release: eliminates AntiHackPC/Auto-YARA false positives on WinVerifyTrust VALID_TRUSTED binaries (MSVC CRT, Qt6, BlueStacks/NSIS uninstallers, Bun, GitLens/GitKraken CLI), purges 92 CA-URL-poisoned Auto-YARA rules, decodes PowerShell -EncodedCommand payloads in EDR before alerting, and enables automatic --reasoning-budget detection for all Omni v2 local models.",
   "highlights_th": [
-    "สร้างเอกสาร Microsoft Word (.docx) หลายหน้าและหนังสือราชการไทยมาตรฐาน (บันทึกข้อความ / หนังสือภายนอก ฟอนต์ TH SarabunPSK ขอบกระดาษมาตรฐาน + ตาราง + เลขหน้า) และไฟล์ Excel (.xlsx) หลายชีตพร้อมสูตร =SUM และกราฟแท่ง/เส้น/วงกลม",
-    "คลังความรู้ประมวลกฎหมายไทยและเอกสาร RAG แบบออฟไลน์ (SQLite FTS5): ค้นตัวบท ป.พ.พ., ป.อาญา, พ.ร.บ.คอมพิวเตอร์, คุ้มครองแรงงาน, PDPA และระเบียบงานสารบรรณพร้อมเลขมาตราแม่นยำ และนำเข้า PDF/DOCX/TXT เพิ่มเองถาวรได้ทันที",
-    "Windows Computer Use เต็มรูปแบบ (ui_inspect_screen + ui_interact): อ่านปุ่ม/ช่องข้อความพร้อมพิกัด (cx, cy) จาก Windows UI Automation + แท็บเบราว์เซอร์ที่เปิดอยู่จริง พร้อมคลิก พิมพ์ภาษาไทย/อังกฤษ และส่งคีย์ลัดจริง",
-    "Universal MCP Connect (Stdio JSON-RPC 2.0 + HTTP) + Self-Installing Skills: ติดตั้งสกิลที่ขาดจากคลังสำรอง สร้าง SKILL.md ใหม่ หรือติดตั้งแพ็กเกจ pip/npm เองอัตโนมัติโดยไม่ต้องรอผู้ใช้",
-    "ระบบขออนุญาตเชื่อมต่อ AI ภายนอกชั่วคราว (Gemini / OpenRouter / Custom) เฉพาะงานที่ผู้ใช้กดยืนยัน พร้อมปุ่มตัดการเชื่อมต่อทันทีและระบบตัดกลับสู่ Local AI อัตโนมัติเมื่อจบงาน",
-    "ปรับจูนความเร็ว Local AI ใหม่ (Vulkan HyperTurbo + CPU AVX2 N-Gram Map-K): ลดโหลด Draft ซ้ำซ้อนบนรุ่นเล็ก 1.7B-3B เร่งความเร็วเพิ่มสูงสุด +77% พร้อมป้องกันโปรเซส llama-server.exe ค้างอัตโนมัติ"
+    "Fast-Path WinVerifyTrust (Authenticode VALID_TRUSTED): ตรวจลายเซ็นดิจิทัลก่อนแกะโค้ดใน Real-Time File Triage, CredentialShield และ EDR ลดภาระ CPU และตัดแจ้งเตือนเท็จบนไฟล์ DLL/Uninstaller แท้ใน %TEMP% โดยยังคงตรวจจับไฟล์ไม่ลงนามหรือใบรับรองปลอมเต็ม 100%",
+    "ปรับปรุง Auto-YARA v5.1 และตัวสกัด IOC: ห้ามสร้างกฎจากไฟล์ที่ลงนาม VALID_TRUSTED, กรอง URL ใบรับรอง PKI/CA (DigiCert/Entrust/Sectigo/GlobalSign/VeriSign) และเลขเวอร์ชัน (เช่น 1.3.5.7) พร้อมล้างกฎปนเปื้อนเก่า 92 ไฟล์",
+    "PowerShell EDR Deep Decode: ถอดรหัส UTF-16LE Base64 ใน -EncodedCommand ก่อนแจ้งเตือน เพื่อข้ามคำสั่งวินิจฉัย UTF-8 ที่ปลอดภัยของระบบและจับเฉพาะเพย์โหลดอันตรายจริง",
+    "รองรับเครื่องมือพัฒนา GitLens (VS Code globalStorage) และ GitKraken CLI (gk.exe) ในรายการเชื่อถือได้มาตรฐานของระบบ",
+    "รองรับการตรวจจับชื่อโมเดลตระกูล Omni v2 อัตโนมัติใน Local AI Runtime เพื่อเปิดโหมด Thinking Budget และคงความเร็ว Vulkan HyperTurbo เต็มประสิทธิภาพ"
   ],
   "highlights_en": [
-    "Multi-page Word (.docx) & Thai official government memo/external letter generator (TH SarabunPSK, tables, page numbers) plus multi-sheet Excel (.xlsx) with formulas and charts",
-    "Offline Thai Legal & Custom Document RAG (SQLite FTS5) with exact statutory section retrieval and permanent PDF/DOCX/TXT ingestion",
-    "Windows UI Automation Computer Use (ui_inspect_screen + ui_interact) with clickable (cx, cy) coordinates, live browser tab inspection, and Unicode typing",
-    "Universal MCP Client (stdio JSON-RPC 2.0 + HTTP) and automatic self-installing skills/packages without waiting for manual setup",
-    "Ephemeral External Cloud AI Grant banner allowing single-task opt-in to Gemini/OpenRouter/Custom with instant disconnect and automatic revocation after completion",
-    "Tuned Vulkan HyperTurbo & CPU AVX2 N-Gram Map-K (+77% faster on 1.7B-3B models) with pre-launch zombie llama-server cleanup"
+    "WinVerifyTrust Fast-Path (Authenticode VALID_TRUSTED) across Real-Time File Triage, CredentialShield, and EDR cuts CPU overhead and stops false positives on signed %TEMP% DLLs/uninstallers while keeping 100% detection on unsigned or tampered payloads",
+    "Hardened Auto-YARA v5.1 & IOC extraction: blocks rule generation on VALID_TRUSTED binaries, filters CA CRL/OCSP/CPS URLs (DigiCert/Entrust/Sectigo/GlobalSign) and version quads, and purges 92 poisoned rules",
+    "PowerShell EDR UTF-16LE Base64 payload inspection filters benign UTF-8 telemetry scripts while still catching real fileless attack commands",
+    "Added VS Code globalStorage extensions (GitLens) and GitKraken CLI (gk.exe) plus major verified publishers to trusted developer allowlists",
+    "Automatic --reasoning-budget detection for Omni v2 models inside Local AI Runtime alongside Vulkan HyperTurbo acceleration"
   ],
   "fixes_th": [
-    "แก้คอขวด Draft 0.6B บนรุ่นเล็ก 1.7B-2B ที่เคยทำให้ความเร็วตกจาก 12-14 tok/s เหลือ 4-8 tok/s และเพิ่มตัวล้างโปรเซส llama-server ค้างอัตโนมัติ",
-    "แก้ป้ายภาษาไทยของโมเดล Omni v2 ให้คิดและตอบเป็นภาษาไทยล้วนปลอดอักษรจีนปน 100% พร้อมรองรับใช้งานข้ามโปรแกรม (OpenCode / Ollama / CLI)",
-    "แก้การบันทึกรูปแบบเอกสาร Word ใน SingleEXE ด้วยการรวมเทมเพลต python-docx/openpyxl/pypdf เข้าสู่ชุดคอมไพล์ Native Cython"
+    "แก้ปัญหากฎ Auto-YARA นำ URL ใบรับรอง DigiCert/Entrust ไปสร้างเงื่อนไข 2 of ($ioc_*) จนแจ้งเตือนลูกโซ่บน msvcp140/vcruntime140/Qt6/BlueStacks/Bun ทั้งหมด",
+    "แก้ CredentialShield ไม่ตรวจ WinVerifyTrust บนไฟล์ Uninstaller แท้ที่รันใน %TEMP% จนเด้งเตือนหยุดการดึงรหัสผ่านโดยไม่จำเป็น",
+    "แก้ EDR แจ้งเตือนสคริปต์ PowerShell -EncodedCommand ตั้งค่า UTF-8 ของระบบเอง และรวมการตรวจจับ omni-v2 เข้าสู่ไบนารี SingleEXE v3.1.1"
   ],
   "fixes_en": [
-    "Fixed 0.6B speculative draft bottleneck on 1.7B-2B models that halved throughput from 12-14 tok/s to 4-8 tok/s, plus added automatic zombie llama-server cleanup",
-    "Enforced pure Thai output with zero Chinese code-switching in Omni v2 models and full compatibility with external OpenAI/OpenCode CLIs",
-    "Bundled python-docx templates, openpyxl, and pypdf cleanly inside the Native Cython SingleEXE build"
+    "Fixed Auto-YARA rules capturing DigiCert/Entrust CRL/OCSP URLs that triggered cascading YARA_FAMILY_SIGNATURE_MATCH false alarms on signed MSVC/Qt6/BlueStacks/Bun binaries",
+    "Fixed CredentialShield missing cached WinVerifyTrust verification on legitimate signed uninstallers executing from %TEMP%",
+    "Fixed EDR flagging benign UTF-8 PowerShell telemetry commands and folded omni-v2 reasoning-budget detection into SingleEXE v3.1.1"
   ],
   "downloads": {
     "windows": {
       "filename": "TKRSProject.exe",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "sha256": "e40b6dfdf37cbd19bcf2f330b13590c828c848579a2e182378ffe5ab11fa0a5f",
-      "size_bytes": 133595579
+      "sha256": "19bae6d8652b38b4ecbc168328ad5052b7b02b0316fc786c5fb38da7fba3cb76",
+      "size_bytes": 133616064
     }
   }
 }
