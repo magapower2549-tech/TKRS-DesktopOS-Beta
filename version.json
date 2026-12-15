@@ -1,8 +1,8 @@
 {
-  "version": "3.0.0",
+  "version": "3.0.1",
   "release_date": "2026-12-15",
-  "title_th": "TKRS ProJect OS v3.0.0 - AI Studio v4 Obsidian · Fast-Chat ตอบไว · Vision แนบภาพ · Google Colab GPU Remote · Self-Improving 2 ชั้น",
-  "title_en": "TKRS ProJect OS v3.0.0 - AI Studio v4 Obsidian · Instant Fast-Chat · Native Vision · Google Colab GPU Remote · 2-Layer Self-Improving",
+  "title_th": "TKRS ProJect OS v3.0.1 - AI Studio v4 Obsidian · Fast-Chat ตอบไว · Vision แนบภาพ · Google Colab GPU Remote · Self-Improving 2 ชั้น",
+  "title_en": "TKRS ProJect OS v3.0.1 - AI Studio v4 Obsidian · Instant Fast-Chat · Native Vision · Google Colab GPU Remote · 2-Layer Self-Improving",
   "summary_th": "ยกระดับ TKRS ProJect OS สู่ v3.0.0: โฉมใหม่ Obsidian UI คมชัดลื่น 60 FPS, AI ตอบคำทักทายไวแบบ Antigravity ไม่มี Checklist หรือแถบเชื่อมต่อรกหน้าแชท, กล่องแจ้งสาเหตุ Error ชัดเจน, เชื่อมต่อ Custom OpenAI ผ่าน Google Colab GPU (14B-32B/Vision) ได้จากทุกเครื่อง พร้อมระบบ Vision (--mmproj), คลังสกิล 990+ ปลอดบั๊ก YAML และคลังเรียนรู้ต่อเนื่อง 2 ชั้น",
   "summary_en": "Major TKRS ProJect OS v3.0.0 release: crisp Obsidian visual polish at 60 FPS, instant Fast-Chat for greetings without clutter or fake checklists, clear inline error callouts, 1-click Google Colab GPU Custom OpenAI bridge (14B-32B/Vision) portable across all PCs, native Vision (--mmproj), 990+ YAML-clean Skills Inspector, and 2-layer Self-Improving memory.",
   "highlights_th": [
@@ -20,11 +20,13 @@
     "2-Layer Self-Improving Memory (SQLite FTS5 + Verified Trajectories) with 100% cross-PC Windows & Linux portability"
   ],
   "fixes_th": [
+    "แก้บั๊ก SingleEXE โหมด Desktop Wallpaper ไม่ส่ง TKRS_EXE_DIR ทำให้หาโฟลเดอร์ AiLocalModel ข้างโปรแกรมไม่เจอ (ตอนนี้สแกนไล่ขึ้น 3 ระดับและเลือกโฟลเดอร์ที่มีไฟล์ .gguf จริงก่อนโฟลเดอร์เปล่าใน AppData)",
     "แก้ปุ่มซ่อนแถบข้าง AI Agent ที่เคยบีบพื้นที่แชทให้เต็มจอสมดุล 100% และแก้ Listener แนบภาพซ้ำซ้อนเมื่อสลับภาษา TH/EN",
     "แก้ตัวอ่านคำอธิบาย Skill YAML แบบหลายบรรทัด (>-) ให้แสดงคำอธิบายครบถ้วนพร้อมลิ้นชักอ่าน SKILL.md เต็มรูปแบบ",
     "ปรับความคมชัดผิว Obsidian Glass, ขอบการ์ด, แถบ Dock และการ์ดต้อนรับทั่วทั้ง TKRS OS ให้สวยงามสม่ำเสมอโดยยังคง 0 backdrop-filter เพื่อกิน RAM ต่ำ"
   ],
   "fixes_en": [
+    "Fixed SingleEXE Desktop Wallpaper host omitting TKRS_EXE_DIR and failing to discover sibling/parent AiLocalModel folders containing user-trained GGUF models",
     "Fixed AI Agent sidebar collapse grid squeezing chat stage and removed duplicate image attachment listeners on TH/EN toggle",
     "Fixed multiline YAML (>-) Skill parser and added slide-in full SKILL.md inspector drawer",
     "Refined Obsidian surface hierarchy, specular card rims, Dock polish, and welcome screen across TKRS OS with zero backdrop-filter overhead"
@@ -33,14 +35,14 @@
     "windows": {
       "filename": "TKRSProject.exe",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "sha256": "1803d3fa6cc22000b994a26c65e95589569b06ad100f1ca025f877114002ea2d",
-      "size_bytes": 130047210
+      "sha256": "f438cbf01a1028768fc91adde8cd64c04835789746a718063ac86f01a2a768ed",
+      "size_bytes": 130030842
     },
     "linux": {
       "filename": "TKRS_ProJect_Linux.tar.gz",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "sha256": "f2ebde489a81ddc0784d06b9d4d5762ba02485018dfee9a7f03a28cad3ddc42d",
-      "size_bytes": 14814586
+      "sha256": "e0f1d53f5ee966dfa1477a944c12f1ecb516917964f54c24b117ccf7f0c91c81",
+      "size_bytes": 14815515
     }
   }
 }
