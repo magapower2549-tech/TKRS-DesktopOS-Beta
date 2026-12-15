@@ -1,48 +1,46 @@
 {
-  "version": "3.0.1",
+  "version": "3.0.2",
   "release_date": "2026-12-15",
-  "title_th": "TKRS ProJect OS v3.0.1 - AI Studio v4 Obsidian · Fast-Chat ตอบไว · Vision แนบภาพ · Google Colab GPU Remote · Self-Improving 2 ชั้น",
-  "title_en": "TKRS ProJect OS v3.0.1 - AI Studio v4 Obsidian · Instant Fast-Chat · Native Vision · Google Colab GPU Remote · 2-Layer Self-Improving",
-  "summary_th": "ยกระดับ TKRS ProJect OS สู่ v3.0.0: โฉมใหม่ Obsidian UI คมชัดลื่น 60 FPS, AI ตอบคำทักทายไวแบบ Antigravity ไม่มี Checklist หรือแถบเชื่อมต่อรกหน้าแชท, กล่องแจ้งสาเหตุ Error ชัดเจน, เชื่อมต่อ Custom OpenAI ผ่าน Google Colab GPU (14B-32B/Vision) ได้จากทุกเครื่อง พร้อมระบบ Vision (--mmproj), คลังสกิล 990+ ปลอดบั๊ก YAML และคลังเรียนรู้ต่อเนื่อง 2 ชั้น",
-  "summary_en": "Major TKRS ProJect OS v3.0.0 release: crisp Obsidian visual polish at 60 FPS, instant Fast-Chat for greetings without clutter or fake checklists, clear inline error callouts, 1-click Google Colab GPU Custom OpenAI bridge (14B-32B/Vision) portable across all PCs, native Vision (--mmproj), 990+ YAML-clean Skills Inspector, and 2-layer Self-Improving memory.",
+  "title_th": "TKRS ProJect OS v3.0.2 - เลือกสภาพแวดล้อมรัน AI 7 แบบ + บันทึกสถิติสูงสุด/ต่ำสุดจากประวัติ + กองทัพโมเดล 1B-8B Uncensored + แก้บั๊ก SingleEXE Local AI",
+  "title_en": "TKRS ProJect OS v3.0.2 - 7-Environment AI Runtime Selector + Min/Max/All-Time Peak Benchmark History + 1B-8B Uncensored Fleet + SingleEXE Popen Fix",
+  "summary_th": "อัปเดตสำคัญ v3.0.2: แก้บั๊ก Cython SingleEXE ทำให้เปิด llama-server.exe ลื่น 100% ไร้ข้อผิดพลาด _tkrs_hidden_popen_init, เพิ่มแผงเลือกสภาพแวดล้อมการทำงาน AI 7 โหมด (CPU AVX2, CPU Turbo Speculative, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) พร้อมระบบ Benchmark ทดสอบจริงและบันทึกค่าความเร็ว ล่าสุด / ต่ำสุด / สูงสุด / สถิติสูงสุดตลอดกาล (All-Time Peak tok/s) ถาวร, รองรับกองทัพโมเดล Full Uncensored ครบ 1B / 3B-VL / 4B-VL / 7B-VL / 8B-VL และปรับจูน Speculative Draft ให้จับคู่ GPU อัตโนมัติ",
+  "summary_en": "Critical v3.0.2 update: fixes Cython SingleEXE subprocess.Popen descriptor crash so llama-server.exe launches cleanly every time, introduces a 7-Environment AI Execution Selector (CPU AVX2, CPU Turbo Speculative, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) with live benchmarking and persistent Last / Min / Max / All-Time Peak tok/s history, expands the Full Uncensored model fleet across 1B / 3B-VL / 4B-VL / 7B-VL / 8B-VL, and matches speculative draft GPU offload to eliminate UMA stalls.",
   "highlights_th": [
-    "Fast-Chat ตอบไวธรรมชาติ: คำทักทายหรือคำถามทั่วไปคิดสั้นแล้วตอบทันที ไม่ฉีดสคีมา 25 เครื่องมือหรือพาธเครื่องส่วนตัวลงบทสนทนา และซ่อน Checklist 3 ขั้นไว้แสดงเฉพาะงานหลายขั้นตอนจริง",
-    "หน้าแชทสะอาดแบบ Antigravity: ย้ายสถานะการเชื่อมต่อโมเดลไปไว้แถบล่างเงียบๆ แสดงกล่องแจ้งเตือน Error พร้อมสาเหตุและวิธีแก้ในแชททันทีเมื่อเกิดปัญหาจริงเท่านั้น",
-    "Custom OpenAI เชื่อม Google Colab GPU ได้ทันทีทุกเครื่อง: ปุ่มตั้งค่าด่วน Colab Free T4 (14B) / Pro L4-A100 (32B & Vision), ปุ่มทดสอบและดึงรุ่นโมเดลจริงจาก /v1/models และปุ่มคัดลอกโค้ดเปิดเซิร์ฟเวอร์ Colab ในคลิกเดียว",
-    "AI Studio v4 Obsidian Telemetry + Native Vision (--mmproj): กราฟคลื่น tok/s สด, วงแหวน Context Window, แนบภาพ/วางภาพ (Ctrl+V)/แคปหน้าจอให้ AI อ่านด้วยตาจริง, ค้นเว็บเชิงลึก (web_search_deep) และสรุปหลักฐานอ้างอิงท้ายคำตอบ",
-    "ระบบเรียนรู้ต่อเนื่อง 2 ชั้น (SQLite FTS5 + Verified Trajectories) พร้อมรองรับทั้ง Windows และ Linux ข้ามเครื่อง 100% ไม่มีพาธผูกเครื่องส่วนตัว"
+    "เลือกสภาพแวดล้อมรัน AI ได้ 7 รูปแบบ (CPU AVX2, CPU Turbo 0.5B/0.6B Draft+NGram, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) พร้อมสลับใช้งานได้ในคลิกเดียว",
+    "ระบบทดสอบ Benchmark สภาพแวดล้อมจริง (1 ปุ่มทดสอบทุกโหมด) แสดงสถิติ ล่าสุด / ต่ำสุด / สูงสุดรอบล่าสุด / สถิติสูงสุดจากประวัติ (All-Time Peak tok/s) และรุ่นที่ทำสถิติ บันทึกถาวรข้ามการรีสตาร์ท",
+    "รองรับกองทัพโมเดล TKRS Full Uncensored ครบทุกขนาด 1.7B Turbo · 3B-VL VelocityAgent · 4B-VL OmniAgent · 7B-VL ApexAgent · 8B-VL TitanAgent (อ่านภาพได้ + คิดวิเคราะห์ + โค้ด/RE/Cyber ครบทุกสาย)",
+    "อัปเกรด Speculative Decoding จับคู่ทั้ง Qwen3-0.6B และ Qwen2.5-Coder-0.5B อัตโนมัติ พร้อม --spec-draft-ngl ตามโหมด GPU ลดอาการคอขวด CPU<->GPU บน iGPU/Vega/RTX",
+    "บันทึกความเร็ว tok/s จากการแชท Local AI จริงลงประวัติของแต่ละสภาพแวดล้อมอัตโนมัติทันทีทุกคำตอบ"
   ],
   "highlights_en": [
-    "Instant Fast-Chat: greetings and conversational prompts respond immediately without dumping 25 tool schemas or local workspace paths, showing checklists only on real multi-step plans",
-    "Clean Antigravity-style chat stream: quiet bottom status strip for connections, inline tool traces only when tools run, and structured Error Callout boxes with exact root cause and fix hints",
-    "Portable Custom OpenAI -> Google Colab GPU bridge: 1-click Colab T4 (14B) & Pro L4/A100 (32B/Vision) presets, live /v1/models discovery & latency test, and copyable 1-cell Colab GPU server launcher",
-    "AI Studio v4 Obsidian Telemetry & Native Vision (--mmproj): live tok/s sparkline, Context Ring Gauge, paste/upload/screenshot Vision inspection, deep web research, and verified Provenance summary cards",
-    "2-Layer Self-Improving Memory (SQLite FTS5 + Verified Trajectories) with 100% cross-PC Windows & Linux portability"
+    "7 selectable AI execution environments (CPU AVX2, CPU Turbo 0.5B/0.6B Draft+NGram, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) with 1-click switching",
+    "Real live Multi-Environment Benchmark Suite tracking Last, Min, Recent Max, and All-Time Peak tok/s per environment & model, persisted across restarts",
+    "Full Uncensored TKRS model fleet across 1.7B Turbo, 3B-VL VelocityAgent, 4B-VL OmniAgent, 7B-VL ApexAgent, and 8B-VL TitanAgent (Vision + Thinking + Code/RE/Cyber)",
+    "Dual-family Speculative Decoding auto-matching Qwen3-0.6B and Qwen2.5-Coder-0.5B with GPU-matched --spec-draft-ngl to remove UMA sync stalls",
+    "Automatic real-chat tok/s telemetry recording into per-environment benchmark history on every Local AI reply"
   ],
   "fixes_th": [
-    "แก้บั๊ก SingleEXE โหมด Desktop Wallpaper ไม่ส่ง TKRS_EXE_DIR ทำให้หาโฟลเดอร์ AiLocalModel ข้างโปรแกรมไม่เจอ (ตอนนี้สแกนไล่ขึ้น 3 ระดับและเลือกโฟลเดอร์ที่มีไฟล์ .gguf จริงก่อนโฟลเดอร์เปล่าใน AppData)",
-    "แก้ปุ่มซ่อนแถบข้าง AI Agent ที่เคยบีบพื้นที่แชทให้เต็มจอสมดุล 100% และแก้ Listener แนบภาพซ้ำซ้อนเมื่อสลับภาษา TH/EN",
-    "แก้ตัวอ่านคำอธิบาย Skill YAML แบบหลายบรรทัด (>-) ให้แสดงคำอธิบายครบถ้วนพร้อมลิ้นชักอ่าน SKILL.md เต็มรูปแบบ",
-    "ปรับความคมชัดผิว Obsidian Glass, ขอบการ์ด, แถบ Dock และการ์ดต้อนรับทั่วทั้ง TKRS OS ให้สวยงามสม่ำเสมอโดยยังคง 0 backdrop-filter เพื่อกิน RAM ต่ำ"
+    "แก้บั๊กวิกฤตในโหมด SingleEXE (Cython) ที่ขึ้น '_tkrs_hidden_popen_init() takes at least 2 positional arguments (1 given)' เมื่อสตาร์ท llama-server.exe โดยเปลี่ยนเป็น Descriptor Class (_TkrsPopenInitDescriptor) ที่ bind self ถูกต้อง 100%",
+    "แก้ปัญหา Speculative Draft รันบน CPU ระหว่างที่โมเดลหลักรันบน Vulkan/CUDA GPU จนทำให้ความเร็วตก (ปรับ --spec-draft-ngl ให้ตรงกับโหมด GPU)",
+    "คงความเข้ากันได้ 100% บนคอมพิวเตอร์ทุกเครื่อง (Windows + Linux) พร้อมสแกนโฟลเดอร์ AiLocalModel อัตโนมัติในโหมด SingleEXE และ Desktop Wallpaper"
   ],
   "fixes_en": [
-    "Fixed SingleEXE Desktop Wallpaper host omitting TKRS_EXE_DIR and failing to discover sibling/parent AiLocalModel folders containing user-trained GGUF models",
-    "Fixed AI Agent sidebar collapse grid squeezing chat stage and removed duplicate image attachment listeners on TH/EN toggle",
-    "Fixed multiline YAML (>-) Skill parser and added slide-in full SKILL.md inspector drawer",
-    "Refined Obsidian surface hierarchy, specular card rims, Dock polish, and welcome screen across TKRS OS with zero backdrop-filter overhead"
+    "Fixed critical Cython SingleEXE crash '_tkrs_hidden_popen_init() takes at least 2 positional arguments (1 given)' when launching llama-server.exe using a proper Python descriptor class (_TkrsPopenInitDescriptor)",
+    "Fixed CPU-GPU UMA stall when speculative draft stayed on CPU while the target model ran on Vulkan/CUDA GPU by matching --spec-draft-ngl",
+    "Preserved 100% cross-PC Windows & Linux portability with automatic AiLocalModel discovery in SingleEXE and Desktop Wallpaper modes"
   ],
   "downloads": {
     "windows": {
       "filename": "TKRSProject.exe",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "sha256": "f438cbf01a1028768fc91adde8cd64c04835789746a718063ac86f01a2a768ed",
-      "size_bytes": 130030842
+      "sha256": "1d8a455e609883e9a8d2051104a8d2bd8b41074f860745452dc0d49137addbf3",
+      "size_bytes": 130235635
     },
     "linux": {
       "filename": "TKRS_ProJect_Linux.tar.gz",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "sha256": "e0f1d53f5ee966dfa1477a944c12f1ecb516917964f54c24b117ccf7f0c91c81",
-      "size_bytes": 14815515
+      "sha256": "81d8603c9c5d4f43d1ec6fddd2e9f6ff1782f4b976035dd63d744fb34b9527d0",
+      "size_bytes": 14826388
     }
   }
 }
