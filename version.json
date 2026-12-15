@@ -1,46 +1,48 @@
 {
-  "version": "3.0.2",
-  "release_date": "2026-12-15",
-  "title_th": "TKRS ProJect OS v3.0.2 - เลือกสภาพแวดล้อมรัน AI 7 แบบ + บันทึกสถิติสูงสุด/ต่ำสุดจากประวัติ + กองทัพโมเดล 1B-8B Uncensored + แก้บั๊ก SingleEXE Local AI",
-  "title_en": "TKRS ProJect OS v3.0.2 - 7-Environment AI Runtime Selector + Min/Max/All-Time Peak Benchmark History + 1B-8B Uncensored Fleet + SingleEXE Popen Fix",
-  "summary_th": "อัปเดตสำคัญ v3.0.2: แก้บั๊ก Cython SingleEXE ทำให้เปิด llama-server.exe ลื่น 100% ไร้ข้อผิดพลาด _tkrs_hidden_popen_init, เพิ่มแผงเลือกสภาพแวดล้อมการทำงาน AI 7 โหมด (CPU AVX2, CPU Turbo Speculative, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) พร้อมระบบ Benchmark ทดสอบจริงและบันทึกค่าความเร็ว ล่าสุด / ต่ำสุด / สูงสุด / สถิติสูงสุดตลอดกาล (All-Time Peak tok/s) ถาวร, รองรับกองทัพโมเดล Full Uncensored ครบ 1B / 3B-VL / 4B-VL / 7B-VL / 8B-VL และปรับจูน Speculative Draft ให้จับคู่ GPU อัตโนมัติ",
-  "summary_en": "Critical v3.0.2 update: fixes Cython SingleEXE subprocess.Popen descriptor crash so llama-server.exe launches cleanly every time, introduces a 7-Environment AI Execution Selector (CPU AVX2, CPU Turbo Speculative, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) with live benchmarking and persistent Last / Min / Max / All-Time Peak tok/s history, expands the Full Uncensored model fleet across 1B / 3B-VL / 4B-VL / 7B-VL / 8B-VL, and matches speculative draft GPU offload to eliminate UMA stalls.",
+  "version": "3.0.3",
+  "release_date": "2026-12-16",
+  "title_th": "TKRS ProJect OS v3.0.3 - ปรับขนาดตามแถบงานทั้ง 4 ด้าน · แก้หน้าต่างเลือกไฟล์ Native Windows · AI คิดตอบตรงทันที · สกิล Playwright/Browse พกพา · ล้างแจ้งเตือนเท็จ 100%",
+  "title_en": "TKRS ProJect OS v3.0.3 - 4-Edge Live Taskbar Auto-Fit · Native OS File Picker · Instant Knowledge Thinking · Portable Playwright/Browse Skills · Zero False Alerts",
+  "summary_th": "อัปเดตสำคัญ v3.0.3: แก้หน้าจอ Desktop ให้ยืด-หดตามตำแหน่งแถบงาน Windows ทั้ง 4 ด้าน (ขวา/ซ้าย/บน/ล่าง/Auto-Hide) อัตโนมัติหลัง Windows Update, แทนที่ tkinter ด้วยหน้าต่างเลือกไฟล์/โฟลเดอร์มาตรฐาน Windows Native ใช้ได้ 100% ใน SingleEXE, ล้างป้าย .py/python:stdout ออกจากบันทึก Console, ปรับ AI Agent ให้แยกคำถามความรู้ ('คือใคร'/'คืออะไร') คิดใน <think> แล้วตอบตรงทันทีโดยไม่ค้นไฟล์ในเครื่อง พร้อมสกิล playwright-cli/browse พกพา และล้างแจ้งเตือนเท็จ AntiHackPC ทั้งหมด",
+  "summary_en": "Major v3.0.3 reliability release: real-time Win32 work-area tracking for Right/Left/Top/Bottom/Auto-Hide taskbars after Windows updates, native Windows file/folder picker replacing tkinter in SingleEXE, clean runtime log labels without .py leaks, smart AI intent routing so general knowledge & identity questions think and answer directly without scanning workspace files, portable playwright-cli/browse skill fallbacks, and zero false-positive AntiHackPC alerts.",
   "highlights_th": [
-    "เลือกสภาพแวดล้อมรัน AI ได้ 7 รูปแบบ (CPU AVX2, CPU Turbo 0.5B/0.6B Draft+NGram, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) พร้อมสลับใช้งานได้ในคลิกเดียว",
-    "ระบบทดสอบ Benchmark สภาพแวดล้อมจริง (1 ปุ่มทดสอบทุกโหมด) แสดงสถิติ ล่าสุด / ต่ำสุด / สูงสุดรอบล่าสุด / สถิติสูงสุดจากประวัติ (All-Time Peak tok/s) และรุ่นที่ทำสถิติ บันทึกถาวรข้ามการรีสตาร์ท",
-    "รองรับกองทัพโมเดล TKRS Full Uncensored ครบทุกขนาด 1.7B Turbo · 3B-VL VelocityAgent · 4B-VL OmniAgent · 7B-VL ApexAgent · 8B-VL TitanAgent (อ่านภาพได้ + คิดวิเคราะห์ + โค้ด/RE/Cyber ครบทุกสาย)",
-    "อัปเกรด Speculative Decoding จับคู่ทั้ง Qwen3-0.6B และ Qwen2.5-Coder-0.5B อัตโนมัติ พร้อม --spec-draft-ngl ตามโหมด GPU ลดอาการคอขวด CPU<->GPU บน iGPU/Vega/RTX",
-    "บันทึกความเร็ว tok/s จากการแชท Local AI จริงลงประวัติของแต่ละสภาพแวดล้อมอัตโนมัติทันทีทุกคำตอบ"
+    "Desktop Shell ปรับขนาดตามแถบงาน Windows ทั้ง 4 ด้านแบบเรียลไทม์ (SPI_GETWORKAREA + Shell_TrayWnd + WM_SETTINGCHANGE): ย้ายแถบงานไปขวา/ซ้าย/บน/ล่าง ขยายเต็มพื้นที่ว่างด้านล่างและไม่บังแถบงานอีกต่อไป",
+    "หน้าต่างเลือกไฟล์/โฟลเดอร์ Native Windows WinForms STA (/api/system/pick) + Linux Zenity/KDialog: ใช้ได้ 100% ใน SingleEXE ไร้ข้อผิดพลาด No module named 'tkinter'",
+    "AI Agent แยกเจตนาอัจฉริยะ + Thinking จริง: ถาม 'คือใคร' / 'คืออะไร' / คำถามความรู้ โมเดลคิดวิเคราะห์ใน <think> แล้วตอบทันทีโดยไม่เผลอไปสแกนไฟล์ในเครื่อง รองรับรุ่น 1B-8B ครบทุกขนาด (รวม VelocityAgent-3B-VL และ ApexAgent-7B-VL)",
+    "สกิล browse / playwright-cli ทำงานได้ทุกเครื่องทันที: ค้นหา playwright-cli ใน %APPDATA%\\npm, สลับใช้ Chromium/Brave/Chrome/Edge อัตโนมัติ และมีโหมด HTTP Web Reader ในตัวเมื่อเครื่องยังไม่ได้ลง Node/Playwright",
+    "เลือกสภาพแวดล้อมรัน AI 7 รูปแบบพร้อมประวัติสถิติ Min / Max / All-Time Peak tok/s ถาวร และชุด Modelfile พกพาสำหรับนำโมเดล TKRS 1B-8B ไปใช้ใน Ollama / LM Studio / แอปอื่นได้ทันที"
   ],
   "highlights_en": [
-    "7 selectable AI execution environments (CPU AVX2, CPU Turbo 0.5B/0.6B Draft+NGram, Vulkan Hybrid, Vulkan Full GPU, CUDA GPU, Ollama, Colab Remote) with 1-click switching",
-    "Real live Multi-Environment Benchmark Suite tracking Last, Min, Recent Max, and All-Time Peak tok/s per environment & model, persisted across restarts",
-    "Full Uncensored TKRS model fleet across 1.7B Turbo, 3B-VL VelocityAgent, 4B-VL OmniAgent, 7B-VL ApexAgent, and 8B-VL TitanAgent (Vision + Thinking + Code/RE/Cyber)",
-    "Dual-family Speculative Decoding auto-matching Qwen3-0.6B and Qwen2.5-Coder-0.5B with GPU-matched --spec-draft-ngl to remove UMA sync stalls",
-    "Automatic real-chat tok/s telemetry recording into per-environment benchmark history on every Local AI reply"
+    "Real-time 4-edge Windows Taskbar auto-fit (SPI_GETWORKAREA + Shell_TrayWnd + WM_SETTINGCHANGE): moving the taskbar to Right/Left/Top/Bottom fills freed edges and never covers the taskbar",
+    "Native Windows WinForms STA file/folder picker (/api/system/pick) + Linux Zenity/KDialog: works 100% in SingleEXE with zero tkinter dependency",
+    "Smart AI intent routing & real Thinking: identity and general knowledge questions think inside <think> and reply directly without scanning workspace files, covering the full 1B-8B fleet",
+    "Portable browse & playwright-cli skills out-of-the-box: auto-resolves %APPDATA%\\npm playwright-cli, Chromium/Brave/Chrome/Edge, and built-in HTTP web reader fallback",
+    "7-Environment AI Runtime Selector with persistent Min / Max / All-Time Peak tok/s history plus portable Modelfiles for Ollama, LM Studio, and third-party apps"
   ],
   "fixes_th": [
-    "แก้บั๊กวิกฤตในโหมด SingleEXE (Cython) ที่ขึ้น '_tkrs_hidden_popen_init() takes at least 2 positional arguments (1 given)' เมื่อสตาร์ท llama-server.exe โดยเปลี่ยนเป็น Descriptor Class (_TkrsPopenInitDescriptor) ที่ bind self ถูกต้อง 100%",
-    "แก้ปัญหา Speculative Draft รันบน CPU ระหว่างที่โมเดลหลักรันบน Vulkan/CUDA GPU จนทำให้ความเร็วตก (ปรับ --spec-draft-ngl ให้ตรงกับโหมด GPU)",
-    "คงความเข้ากันได้ 100% บนคอมพิวเตอร์ทุกเครื่อง (Windows + Linux) พร้อมสแกนโฟลเดอร์ AiLocalModel อัตโนมัติในโหมด SingleEXE และ Desktop Wallpaper"
+    "แก้ POST /api/system/pick -> No module named 'tkinter' ใน SingleEXE อย่างถาวรด้วย Native WinForms STA Dialog",
+    "แก้ Desktop Shell เว้นช่องว่างด้านล่างและบังแถบงานเมื่อย้าย Windows Taskbar ไปด้านขวา/ซ้ายหลังอัปเดต Windows",
+    "ล้างป้าย python:stdout และชื่อไฟล์ .py ภายในออกจากระบบบันทึก Console Log เป็น [TKRS_Core · runtime]",
+    "ล้างแจ้งเตือนเท็จ AntiHackPC ทั้ง 4 รายการ: TKRSProject.exe ใน Downloads, GoogleUpdaterTaskUser ใน Registry Run, KuroCat.exe ใน CredentialShield และ Parsec Daemon ใน Program Files"
   ],
   "fixes_en": [
-    "Fixed critical Cython SingleEXE crash '_tkrs_hidden_popen_init() takes at least 2 positional arguments (1 given)' when launching llama-server.exe using a proper Python descriptor class (_TkrsPopenInitDescriptor)",
-    "Fixed CPU-GPU UMA stall when speculative draft stayed on CPU while the target model ran on Vulkan/CUDA GPU by matching --spec-draft-ngl",
-    "Preserved 100% cross-PC Windows & Linux portability with automatic AiLocalModel discovery in SingleEXE and Desktop Wallpaper modes"
+    "Permanently fixed POST /api/system/pick 'No module named tkinter' in SingleEXE via native WinForms STA dialogs",
+    "Fixed Desktop Shell leaving bottom gap and obscuring Right/Left-docked taskbars after Windows updates",
+    "Removed python:stdout and internal .py filename labels from Console logs in favor of [TKRS_Core · runtime]",
+    "Eliminated 4 AntiHackPC false positives: TKRSProject.exe self-detection in Downloads, GoogleUpdaterTaskUser Registry Run, KuroCat.exe in CredentialShield, and Program Files Parsec Daemon"
   ],
   "downloads": {
     "windows": {
       "filename": "TKRSProject.exe",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
-      "sha256": "1d8a455e609883e9a8d2051104a8d2bd8b41074f860745452dc0d49137addbf3",
-      "size_bytes": 130235635
+      "sha256": "78c0d9e514bb6fa3095c07b0910f7f1ee9c4256dc497f744780f478c619626aa",
+      "size_bytes": 130195910
     },
     "linux": {
       "filename": "TKRS_ProJect_Linux.tar.gz",
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "sha256": "81d8603c9c5d4f43d1ec6fddd2e9f6ff1782f4b976035dd63d744fb34b9527d0",
-      "size_bytes": 14826388
+      "sha256": "4a9d18c795f671862ed50d67d98076db1b1f14419ec3eac70f6574e9ff7ad581",
+      "size_bytes": 14830307
     }
   }
 }
