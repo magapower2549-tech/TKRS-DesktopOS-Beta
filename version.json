@@ -37,12 +37,6 @@
       "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRSProject.exe",
       "sha256": "78c0d9e514bb6fa3095c07b0910f7f1ee9c4256dc497f744780f478c619626aa",
       "size_bytes": 130195910
-    },
-    "linux": {
-      "filename": "TKRS_ProJect_Linux.tar.gz",
-      "url": "https://github.com/magapower2549-tech/TKRS-DesktopOS-Beta/releases/download/v1.0.0/TKRS_ProJect_Linux.tar.gz",
-      "sha256": "4a9d18c795f671862ed50d67d98076db1b1f14419ec3eac70f6574e9ff7ad581",
-      "size_bytes": 14830307
     }
   }
 }
